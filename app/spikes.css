@@ -1,0 +1,280 @@
+.spikeRail {
+  border-bottom: 1px solid var(--line);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  min-width: 0;
+  padding: 10px 20px;
+  flex-shrink: 0;
+  color: var(--body);
+}
+.spikeTools,
+.spikeLegend,
+.spikeLegend span,
+.spikeToggle,
+.spikeDetail,
+.spikeTotals,
+.spikeNav,
+.spikeNav label,
+.spikeNav button,
+.bigKey {
+  display: flex;
+  align-items: center;
+}
+.spikeTools,
+.spikeDetail,
+.spikeTotals {
+  flex-wrap: wrap;
+  gap: 7px 15px;
+}
+.spikeToggle {
+  border-radius: 7px;
+  background: var(--control);
+  font-weight: 640;
+  gap: 7px;
+  padding: 6px 10px;
+  color: var(--muted);
+}
+.spikeToggle[aria-pressed="true"] {
+  background: var(--glow);
+  color: var(--purple);
+}
+.spikeToggle b {
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+.spikeTools .threshold select {
+  padding: 6px 25px 6px 9px;
+}
+.spikeLegend {
+  gap: 13px;
+  font-size: 0.84rem;
+}
+.spikeLegend span {
+  gap: 5px;
+}
+.spikeLegend i,
+.bigKey i,
+.hit .bigSpike {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--green);
+}
+.spikeLegend span + span i {
+  background: var(--red);
+}
+.spikeOrigin {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-left: auto;
+}
+.spikeDetail {
+  justify-content: space-between;
+  margin-top: 8px;
+  min-height: 30px;
+}
+.spikeNav {
+  gap: 6px;
+  white-space: nowrap;
+}
+.spikeNav button,
+.spikeNav label {
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text);
+  border-radius: 5px;
+  min-height: 28px;
+}
+.spikeNav button {
+  width: 28px;
+  background: var(--control);
+}
+.spikeNav button:hover,
+.spikeNav label:hover,
+.spikeNav label:focus-within {
+  color: var(--purple);
+  background: var(--glow);
+}
+.spikeNav label {
+  position: relative;
+  padding: 4px 5px;
+  gap: 4px;
+  font-weight: 590;
+  letter-spacing: 0;
+}
+.spikeNav select {
+  cursor: pointer;
+  font: inherit;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  background: var(--panel);
+  color: var(--text);
+}
+.spikeNav label:focus-within {
+  outline: 2px solid var(--purple);
+}
+.spikeTotals span,
+.spikeTotals b {
+  font-weight: 590;
+  white-space: nowrap;
+}
+.spikeTotals b {
+  color: var(--text);
+}
+.spikeTotals strong {
+  font-weight: 680;
+  color: var(--btc);
+}
+.noSpikes button {
+  color: var(--purple);
+  font-weight: 620;
+  padding: 3px 2px;
+}
+.spikeRule,
+.noSpikes {
+  font-size: 0.805rem;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.spikeRule {
+  line-height: 1.45;
+}
+.bigKey {
+  font-size: 0.82rem;
+  gap: 7px;
+  color: var(--body);
+  margin-top: 34px;
+}
+.bigKey + .graphFoot {
+  margin-top: 8px;
+}
+.bigKey i,
+.hit .bigSpike {
+  background: var(--btc);
+  box-shadow: 0 0 0 2px var(--panel);
+  width: 8px;
+  height: 8px;
+}
+.hit .bigSpike {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.hit:has(button:nth-child(49)) .bigSpike {
+  width: 5px;
+  height: 8px;
+  border-radius: 2px;
+  box-shadow: none;
+}
+@media (max-width: 980px) {
+  .spikeOrigin {
+    margin-left: 0;
+  }
+  .spikeDetail {
+    justify-content: flex-start;
+  }
+  .spikeRail {
+    padding: 9px 14px;
+  }
+  .spikeTools,
+  .spikeDetail,
+  .spikeTotals {
+    gap: 6px 10px;
+  }
+}
+@media (max-width: 720px) {
+  .spikeTools {
+    justify-content: space-between;
+  }
+  .spikeOrigin {
+    width: 100%;
+  }
+  .spikeRail .spikeLegend {
+    gap: 10px;
+  }
+  .spikeTotals {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 3px 15px;
+  }
+  .spikeDetail {
+    gap: 5px 12px;
+  }
+  .spikeNav {
+    font-size: 0.83rem;
+    gap: 4px;
+  }
+  .spikeNav label {
+    padding-inline: 2px;
+  }
+  .spikeTotals {
+    font-size: 0.86rem;
+  }
+  .spikeRule {
+    font-size: 0.79rem;
+  }
+}
+@media (max-width: 560px) {
+  .spikeRail {
+    padding: 9px 12px;
+  }
+  .spikeToggle {
+    font-size: 0.86rem;
+  }
+  .spikeRail .spikeLegend {
+    font-size: 0.79rem;
+  }
+  .spikeRail .spikeOrigin {
+    font-size: 0.77rem;
+  }
+  .spikeTools .threshold select {
+    font-size: 0.83rem;
+  }
+  .spikeDetail {
+    margin-top: 5px;
+  }
+  .spikeTotals {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    font-size: 0.835rem;
+  }
+  .spikeTotals b {
+    order: -1;
+  }
+  .spikeTools .spikeLegend {
+    width: 100%;
+    gap: 16px;
+  }
+  .spikeRail.enabled .spikeOrigin {
+    font-size: 0.76rem;
+    line-height: 1.3;
+  }
+  .spikeRail:not(.enabled) .spikeOrigin {
+    display: none;
+  }
+  .spikeRule {
+    font-size: 0.77rem;
+  }
+  .bigKey {
+    font-size: 0.77rem;
+  }
+}
+@media (max-height: 600px) {
+  .isWide .spikeRule,
+  .isWide .spikeLegend,
+  .isWide .spikeOrigin {
+    display: none;
+  }
+  .isWide .spikeRail {
+    padding: 4px 10px;
+  }
+  .isWide .spikeDetail {
+    margin-top: 2px;
+  }
+}

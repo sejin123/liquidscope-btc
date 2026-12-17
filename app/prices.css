@@ -1,0 +1,843 @@
+.topBar {
+  gap: clamp(18px, 2.8vw, 44px);
+}
+.topBar nav {
+  gap: clamp(14px, 1.7vw, 28px);
+}
+.topBar nav .shortNav {
+  display: none;
+}
+.priceJump,
+.hourLink,
+.assetName,
+.assetName a,
+.spotPrice,
+.quoteStatus,
+.priceTools,
+.tfList,
+.maTools,
+.plotStyles,
+.zoomTools,
+.barRead,
+.barRead > div,
+.avgRead,
+.focusBand,
+.lowerTools,
+.liquidLegend,
+.chartMeta,
+.chartMeta a,
+.miniPrice {
+  display: flex;
+  align-items: center;
+}
+.priceJump {
+  margin-left: auto;
+  gap: 9px;
+  font-weight: 530;
+  font-size: 0.9rem;
+  color: var(--body);
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  white-space: nowrap;
+}
+.priceJump:hover {
+  background: var(--hover);
+  border-color: var(--purple);
+}
+.priceJump svg,
+.jumpText {
+  color: var(--purple);
+}
+.priceJump b {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.priceJump strong {
+  font-size: 1rem;
+  color: var(--text);
+}
+.jumpText {
+  border-left: 1px solid var(--grid);
+  padding-left: 11px;
+  margin-left: 2px;
+  font-size: 0.84rem;
+}
+.hourLink {
+  color: var(--btc);
+  width: fit-content;
+  gap: 5px;
+}
+.hourLink:hover b {
+  text-decoration: underline;
+}
+.assetSummary {
+  display: flex;
+  gap: clamp(20px, 5vw, 90px);
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 0 24px;
+}
+.assetName {
+  gap: 10px;
+}
+.assetName h1 {
+  font-size: 1.48rem;
+}
+.assetName .btc {
+  width: 29px;
+  height: 29px;
+}
+.assetName a,
+.chartMeta a {
+  gap: 5px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.assetName a:hover,
+.chartMeta a:hover,
+.tvNotice a:hover {
+  color: var(--purple);
+}
+.spotPrice {
+  gap: 13px;
+  margin-top: 12px;
+}
+.spotPrice strong {
+  font-size: clamp(1.96rem, 3vw, 2.7rem);
+  font-weight: 720;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+.spotPrice > span {
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-size: 1rem;
+}
+.spotPrice b {
+  font-weight: 640;
+}
+.spotPrice .rise {
+  background: color-mix(in srgb, var(--green) 13%, transparent);
+}
+.spotPrice .fall {
+  background: color-mix(in srgb, var(--red) 13%, transparent);
+}
+.quoteStatus {
+  gap: 7px;
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+.quoteStatus i {
+  border-radius: 50%;
+  width: 6px;
+  height: 6px;
+  background: var(--muted);
+}
+.quoteStatus i.live {
+  background: var(--green);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--green) 10%, transparent);
+}
+.quoteStatus i.poll,
+.quoteStatus i.stale {
+  background: var(--btc);
+}
+.quoteStatus button {
+  padding: 3px;
+}
+.quoteStatus button:hover {
+  color: var(--text);
+}
+.quoteWarning {
+  font-size: 0.94rem;
+  color: var(--btc);
+  line-height: 1.65;
+  margin: 0 0 16px;
+}
+.quoteWarning button {
+  text-decoration: underline;
+}
+.dayStats {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  column-gap: clamp(24px, 3.7vw, 66px);
+  row-gap: 18px;
+}
+.dayStats dt {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 9px;
+}
+.dayStats dd {
+  font-size: clamp(1rem, 1.36vw, 1.18rem);
+  font-weight: 620;
+  white-space: nowrap;
+}
+.prices > .fxNote {
+  margin: -8px 0 16px;
+}
+.terminal {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+body:has(.terminal.isWide) {
+  overflow: hidden;
+}
+.terminal.isWide {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  border: 0;
+  border-radius: 0;
+}
+.priceTools {
+  border-bottom: 1px solid var(--line);
+  padding: 13px 19px;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.priceTools button,
+.pricePast {
+  border-radius: 7px;
+  font-weight: 540;
+  color: var(--body);
+  height: 34px;
+  min-width: 34px;
+  font-size: 0.91rem;
+}
+.priceTools button:hover,
+.pricePast:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+.tfList {
+  gap: 3px;
+}
+.tfList button {
+  padding: 0 11px;
+}
+.priceTools button[aria-pressed="true"]:not(.maTools button) {
+  background: var(--glow);
+  color: var(--purple);
+}
+.maTools,
+.plotStyles {
+  position: relative;
+  padding-left: 19px;
+  gap: 4px;
+}
+.maTools:before,
+.plotStyles:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 1px;
+  background: var(--grid);
+  height: 21px;
+}
+.maTools button {
+  padding: 0 8px;
+  font-size: 0.88rem;
+}
+.maTools button[aria-pressed="false"] {
+  opacity: 0.62;
+  text-decoration: line-through;
+}
+.maTools i {
+  width: 15px;
+  height: 2px;
+  background: var(--btc);
+}
+.maTools button:last-child i {
+  background: var(--purple);
+}
+.zoomTools {
+  gap: 2px;
+  margin-left: auto;
+}
+.miniPrice {
+  gap: 8px;
+  color: var(--body);
+  font-weight: 550;
+}
+.miniPrice span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.miniPrice b {
+  font-weight: 670;
+}
+.focusBand {
+  background: var(--glow);
+  color: var(--purple);
+  justify-content: space-between;
+  padding: 10px 22px;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 550;
+  flex-wrap: wrap;
+}
+.candleHUD {
+  padding: 17px 23px 4px;
+  line-height: 1.4;
+  min-height: 80px;
+}
+.barRead {
+  gap: 19px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+}
+.barRead strong {
+  font-weight: 590;
+  color: var(--body);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.barRead em {
+  font-style: normal;
+  font-size: 0.8rem;
+  font-weight: 480;
+  color: var(--muted);
+}
+.barRead > div {
+  gap: 16px;
+  flex-wrap: wrap;
+  font-weight: 560;
+}
+.barRead small {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-right: 6px;
+}
+.barRead b {
+  font-weight: 600;
+}
+.avgRead {
+  gap: 16px;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  flex-wrap: wrap;
+}
+.avgRead b {
+  font-weight: 520;
+  color: var(--body);
+  margin-left: 4px;
+}
+.avgRead .fastMA b {
+  color: var(--btc);
+}
+.avgRead .slowMA b {
+  color: var(--purple);
+}
+.avgRead .priceUnit {
+  margin-left: auto;
+}
+.canvasWrap {
+  position: relative;
+  height: clamp(405px, 53vh, 690px);
+  margin: 4px 12px 7px 14px;
+}
+.isWide .canvasWrap {
+  flex: 1;
+  min-height: 165px;
+}
+.priceCanvas {
+  position: absolute;
+  inset: 0;
+  outline-offset: 2px;
+}
+.priceCanvas:focus-visible {
+  outline: 1px solid var(--accent);
+}
+.priceCanvas table {
+  font: inherit;
+  width: auto;
+  min-width: 0;
+  white-space: normal;
+}
+.priceCanvas table td,
+.priceCanvas table tr:hover td {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  white-space: normal;
+}
+.chartProblem {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.97rem;
+  color: var(--muted);
+  gap: 12px;
+}
+.chartProblem button {
+  color: var(--purple);
+}
+.lowerTools {
+  border-top: 1px solid var(--line);
+  gap: 20px;
+  padding: 12px 20px;
+  min-height: 62px;
+}
+.lowerTools .seg button {
+  font-size: 0.87rem;
+  padding: 7px 11px;
+}
+.liquidLegend,
+.lowerHint,
+.pricePast {
+  color: var(--muted);
+  gap: 12px;
+  font-size: 0.875rem;
+}
+.pricePast {
+  margin-left: auto;
+  gap: 7px;
+  color: var(--body);
+  padding: 0 7px;
+}
+.chartMeta {
+  color: var(--muted);
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  padding: 15px 3px 0;
+}
+.chartMeta a {
+  white-space: nowrap;
+}
+.tvNotice {
+  text-align: right;
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin: 4px 3px 0;
+}
+.tvNotice a {
+  text-decoration: underline;
+  margin-left: 5px;
+}
+@media (max-width: 1120px) {
+  .topBar {
+    gap: 20px;
+  }
+  .topBar nav {
+    gap: 16px;
+  }
+  .topBar .src span,
+  .topBar .sep {
+    display: none;
+  }
+  .tagged .jumpText {
+    display: none;
+  }
+  .assetSummary {
+    gap: 24px;
+  }
+  .dayStats {
+    column-gap: 24px;
+  }
+  .priceTools {
+    gap: 10px;
+  }
+  .tfList button {
+    padding: 0 8px;
+  }
+  .plotStyles,
+  .maTools {
+    padding-left: 12px;
+  }
+}
+@media (max-width: 990px) {
+  .dayStats {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 35px;
+    row-gap: 15px;
+  }
+  .dayStats dt {
+    margin-bottom: 5px;
+  }
+  .assetSummary {
+    justify-content: space-around;
+  }
+  .topBar {
+    gap: 15px;
+  }
+  .topBar nav {
+    gap: 13px;
+  }
+  .topBar .brand {
+    font-size: 1.14rem;
+    gap: 6px;
+  }
+  .topBar .brand svg {
+    width: 25px;
+  }
+  .topBar .topBtns {
+    gap: 7px;
+  }
+  .pageTop.tagged {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 14px;
+  }
+  .tagged > div:first-child {
+    grid-column: 1/-1;
+  }
+  .priceJump {
+    margin-left: 0;
+    justify-self: start;
+  }
+  .priceJump .jumpText {
+    display: block;
+  }
+  .priceTools {
+    gap: 10px;
+    padding: 12px;
+  }
+  .priceTools button {
+    font-size: 0.86rem;
+    min-width: 30px;
+  }
+  .maTools button {
+    padding: 0 4px;
+  }
+  .tfList button {
+    padding: 0 6px;
+  }
+  .lowerTools {
+    gap: 12px;
+    padding: 10px 13px;
+  }
+  .lowerHint {
+    display: none;
+  }
+  .barRead {
+    gap: 7px 12px;
+  }
+  .liquidLegend {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .topBar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 55px 44px;
+    height: auto;
+    gap: 0;
+  }
+  .topBar nav {
+    grid-row: 2;
+    grid-column: 1/-1;
+    gap: 28px;
+  }
+  .topBar .src span {
+    display: inline;
+  }
+}
+@media (max-width: 850px) {
+  .priceTools .tfList {
+    flex: 1;
+    justify-content: space-between;
+  }
+  .priceTools .plotStyles {
+    margin-left: 14px;
+    padding-left: 14px;
+  }
+  .maTools {
+    padding-left: 0;
+    order: 2;
+    flex: 1 0 45%;
+  }
+  .maTools:before {
+    display: none;
+  }
+  .zoomTools {
+    order: 3;
+  }
+  .miniPrice {
+    width: 100%;
+  }
+  .chartMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .tvNotice {
+    text-align: left;
+  }
+  .lowerTools {
+    flex-wrap: wrap;
+  }
+  .liquidLegend {
+    order: 3;
+    width: 100%;
+  }
+}
+@media (max-width: 760px) {
+  .topBar {
+    gap: 0;
+    height: auto;
+  }
+  .topBar nav {
+    gap: 17px;
+    justify-content: space-between;
+  }
+  .tagged .jumpText {
+    display: none;
+  }
+  .assetSummary {
+    justify-content: space-between;
+    padding: 22px 0;
+    flex-wrap: wrap;
+  }
+  .prices .assetMain {
+    width: 100%;
+  }
+  .assetName h1 {
+    font-size: 1.32rem;
+  }
+  .assetName .btc {
+    height: 25px;
+    width: 25px;
+  }
+  .spotPrice {
+    margin-top: 10px;
+  }
+  .spotPrice strong {
+    font-size: 1.92rem;
+  }
+  .dayStats {
+    width: 100%;
+    grid-template-columns: repeat(4, auto);
+    column-gap: 9px;
+  }
+  .dayStats dd {
+    font-size: 0.93rem;
+  }
+  .candleHUD {
+    padding: 12px 14px;
+  }
+  .canvasWrap {
+    margin: 0 6px 5px 7px;
+    height: clamp(330px, 48vh, 520px);
+  }
+  .barRead > div {
+    column-gap: 12px;
+    row-gap: 4px;
+    font-size: 0.88rem;
+  }
+  .avgRead {
+    gap: 5px 12px;
+  }
+  .priceTools {
+    gap: 5px;
+    padding: 9px;
+  }
+  .priceTools .tfList {
+    gap: 1px;
+  }
+  .priceTools button {
+    font-size: 0.89rem;
+  }
+  .priceTools .plotStyles {
+    margin-left: 7px;
+    padding-left: 9px;
+  }
+  .isWide {
+    overflow: auto;
+  }
+}
+@media (max-width: 570px) {
+  .pageTop.tagged {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .tagged > div:first-child {
+    width: 100%;
+  }
+  .tagged .refresh {
+    margin-left: auto;
+    width: auto;
+    gap: 10px;
+  }
+  .tagged .priceJump {
+    padding: 9px;
+    gap: 6px;
+    font-size: 0.84rem;
+  }
+  .priceJump strong {
+    font-size: 0.88rem;
+  }
+  .priceJump b {
+    font-size: 0.8rem;
+  }
+  .tagged .refresh button {
+    padding: 0 10px;
+  }
+  .dayStats {
+    grid-template-columns: 1fr 1fr;
+    gap: 13px 20px;
+  }
+  .assetSummary {
+    gap: 16px;
+  }
+  .assetName .pair {
+    font-size: 0.74rem;
+  }
+  .assetName a {
+    font-size: 0.825rem;
+  }
+  .dayStats dt {
+    font-size: 0.84rem;
+  }
+  .dayStats dd {
+    font-size: 1rem;
+  }
+  .priceTools .tfList button {
+    padding: 0 4px;
+    min-width: 0;
+    font-size: 0.85rem;
+  }
+  .priceTools .plotStyles {
+    gap: 0;
+    margin-left: 1px;
+    padding-left: 4px;
+  }
+  .priceTools .maTools {
+    gap: 5px;
+  }
+  .priceTools .maTools button {
+    font-size: 0.83rem;
+  }
+  .maTools i {
+    width: 11px;
+  }
+  .avgRead {
+    font-size: 0.81rem;
+  }
+  .avgRead .priceUnit {
+    display: none;
+  }
+  .barRead > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 12px;
+    width: 100%;
+  }
+  .barRead > div > b {
+    display: none;
+  }
+  .barRead {
+    font-size: 0.85rem;
+  }
+  .focusBand {
+    padding: 10px 12px;
+    font-size: 0.82rem;
+  }
+  .pricePast,
+  .lowerTools .seg button {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+  .lowerTools {
+    gap: 8px;
+    padding: 9px;
+  }
+  .topBar nav {
+    gap: 15px;
+  }
+  .topBar nav a {
+    flex-shrink: 0;
+  }
+  .priceCanvas table td {
+    font-size: 12px;
+  }
+}
+@media (max-width: 455px) {
+  .topBar nav a > span:first-child,
+  .tagged .refresh button span {
+    display: none;
+  }
+  .topBar nav .shortNav {
+    display: inline;
+  }
+  .topBar nav {
+    gap: 6px;
+    justify-content: space-between;
+  }
+  .tagged .refresh .status {
+    font-size: 0.78rem;
+    margin-left: 0;
+  }
+  .tagged .refresh button {
+    height: 36px;
+    width: 36px;
+    padding: 0;
+  }
+  .tagged .priceJump {
+    height: 36px;
+  }
+}
+@media (max-width: 385px) {
+  .tagged .priceJump svg,
+  .pricePast svg {
+    display: none;
+  }
+  .priceTools .tfList button {
+    padding: 0 3px;
+    font-size: 0.82rem;
+  }
+  .priceTools button {
+    min-width: 27px;
+  }
+  .zoomTools {
+    gap: 0;
+  }
+  .priceTools .maTools button {
+    gap: 4px;
+    padding: 0 2px;
+  }
+  .assetName {
+    gap: 6px;
+  }
+  .priceTools .plotStyles button {
+    min-width: 24px;
+  }
+}
+@media (max-height: 480px) {
+  .isWide .candleHUD {
+    padding-block: 6px;
+    min-height: 0;
+  }
+  .isWide .barRead > div,
+  .isWide .barRead {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 7px;
+  }
+  .isWide .avgRead,
+  .isWide .miniPrice,
+  .isWide .lowerHint {
+    display: none;
+  }
+  .isWide .priceTools {
+    padding: 3px 8px;
+    gap: 4px;
+  }
+  .isWide .lowerTools {
+    padding: 4px 8px;
+    min-height: 0;
+  }
+}

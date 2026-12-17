@@ -1,0 +1,817 @@
+.fStack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.derivatives {
+  padding-top: 24px;
+  --fgap: 20px;
+}
+.fTicker,
+.fSignals,
+.fTabs,
+.fStats,
+.fFields,
+.fPair {
+  display: grid;
+  gap: 14px;
+}
+.fTop,
+.fPrice,
+.fHeading,
+.fButtons,
+.fRow,
+.fTime,
+.fTools,
+.fSources,
+.fCaveat,
+.fToast,
+.fLiq,
+.fEntry,
+.fTabs a,
+.fSelect,
+.fDetails summary,
+.fButtons label,
+.fSources a,
+.fTools button,
+.fPanel h2,
+.derivatives h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.fTop,
+.fHeading {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.fTop {
+  gap: 18px;
+}
+.fAsset {
+  min-width: 260px;
+}
+.fPrice {
+  margin: 7px 0 5px;
+  font-size: 2rem;
+  font-weight: 740;
+  letter-spacing: -0.03em;
+}
+.fPrice small {
+  font-size: 0.9rem;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+.fPrice span {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+.fTime,
+.fNote,
+.fSources,
+.fCaveat,
+.fDetails,
+.fTrade,
+.fRow {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.fTime i {
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.fTime .good {
+  background: var(--green);
+  box-shadow: 0 0 0 4px #23ccac11;
+}
+.fTicker {
+  grid-template-columns: repeat(4, auto);
+  gap: clamp(12px, 2vw, 32px);
+}
+.fTicker > div,
+.fSignals > div,
+.fStats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.fTicker span,
+.fSignals span,
+.fStats dt {
+  font-size: 0.88rem;
+  color: var(--body);
+}
+.fTicker small,
+.fSignals small,
+.fHeading h3 span {
+  font-size: 0.81rem;
+  color: var(--muted);
+  font-weight: 450;
+}
+.fTicker strong,
+.fSignals strong,
+.fStats dd {
+  font-size: 1.04rem;
+  font-weight: 660;
+  margin: 0;
+}
+.fTicker em {
+  font-style: normal;
+}
+.fTabs {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 5px;
+  border-radius: 12px;
+}
+.fTabs a {
+  font-size: 0.94rem;
+  font-weight: 610;
+  justify-content: center;
+  color: var(--body);
+  border-radius: 8px;
+  min-height: 40px;
+}
+.fTabs a[aria-current],
+.fTabs a:hover,
+.fSelected {
+  background: var(--glow);
+  color: var(--purple);
+}
+.fTabs b {
+  font-size: 0.79rem;
+  color: var(--purple);
+}
+.derivatives .simulator,
+.derivatives .priceCases {
+  margin: 0;
+}
+.derivatives .termValue b {
+  font-size: 0.81rem;
+}
+.derivatives .planSetup {
+  padding: 18px var(--fgap);
+}
+.fFields {
+  grid-template-columns: 1fr 1fr 0.93fr 1.7fr;
+  gap: 16px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+.fFields.testing {
+  grid-template-columns: 1fr 1fr;
+}
+.fEntry {
+  align-items: flex-end;
+}
+.fEntry label {
+  flex: 1;
+  min-width: 0;
+}
+.fEntry button,
+.fLink,
+.fMessage button,
+.fSources a {
+  color: var(--purple);
+  font-size: 0.88rem;
+  font-weight: 560;
+}
+.fEntry button {
+  height: 38px;
+  white-space: nowrap;
+}
+.derivatives .planSetup .fNote,
+.fPanel .fNote,
+.fPanel .fDetails,
+.fPanel .fTable {
+  margin-top: 12px;
+}
+.fLiq {
+  background: var(--glow);
+  padding: 10px 12px;
+  flex-wrap: wrap;
+  color: var(--purple);
+  font-size: 0.91rem;
+  border-radius: 9px;
+}
+.fLiq b {
+  font-size: 1.05rem;
+}
+.fLiq small {
+  margin-left: auto;
+  font-size: 0.81rem;
+  color: var(--body);
+}
+.fLines {
+  margin: 14px 0 6px;
+  display: grid;
+  gap: 9px;
+}
+.fLines div,
+.pCurve > div {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-size: 0.89rem;
+  color: var(--muted);
+}
+.fLines dd {
+  margin: 0;
+  font-weight: 590;
+}
+.fLines dd:not(.up, .down) {
+  color: var(--text);
+}
+.derivatives .casePrice {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.derivatives .caseHints {
+  margin: 4px 0 11px;
+}
+.fTools {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  color: var(--body);
+  font-size: 0.875rem;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.fTools button {
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: var(--control);
+  font-weight: 550;
+  gap: 5px;
+}
+.fTools button:last-child {
+  margin-left: auto;
+  color: var(--purple);
+  background: var(--glow);
+}
+.fTools button:hover,
+.fAction:hover {
+  box-shadow: inset 0 0 0 1px var(--purple);
+}
+.derivatives button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.fCaveat {
+  align-items: flex-start;
+  color: var(--body);
+}
+.fCaveat svg {
+  flex-shrink: 0;
+  color: var(--gold);
+  margin-top: 2px;
+}
+.fSelect {
+  position: relative;
+}
+.fSelect select {
+  appearance: none;
+  background: var(--control);
+  border: 1px solid var(--grid);
+  border-radius: 7px;
+  padding: 7px 26px 7px 10px;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+.fSelect svg {
+  position: absolute;
+  right: 7px;
+  color: var(--muted);
+  pointer-events: none;
+}
+.fPanel {
+  padding: var(--fgap);
+  min-width: 0;
+}
+.fPanel h3,
+.fPanel h2,
+.derivatives h2 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 670;
+}
+.fPanel h2 svg,
+.derivatives h2 svg {
+  color: var(--purple);
+}
+.fSignals {
+  grid-template-columns: 1fr 1.18fr 1.6fr 1fr 1fr;
+  margin: 18px 0;
+}
+.fSignals > div {
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+}
+.fSignals > div:first-child {
+  padding-left: 0;
+  border: 0;
+}
+.fSignals strong {
+  font-size: 1.1rem;
+}
+.fDetails summary {
+  cursor: pointer;
+  list-style: none;
+  width: fit-content;
+  color: var(--purple);
+}
+.fDetails summary::-webkit-details-marker {
+  display: none;
+}
+.fDetails[open] summary svg {
+  transform: rotate(180deg);
+}
+.fDetails p {
+  color: var(--body);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin-top: 9px;
+}
+.fPair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.fHeading strong {
+  font-size: 1.35rem;
+}
+.fStats {
+  grid-template-columns: repeat(3, 1fr);
+  margin: 16px 0 0;
+  gap: 14px 8px;
+}
+.fStats dd {
+  overflow-wrap: anywhere;
+}
+.pCurve {
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--shade);
+  margin-top: 16px;
+}
+.pCurve svg {
+  width: 100%;
+  height: 103px;
+}
+.pCurve span {
+  font-size: 0.81rem;
+}
+.fTable {
+  overflow: auto;
+  max-height: 380px;
+}
+.fTable table {
+  border-collapse: collapse;
+  min-width: 100%;
+  width: auto;
+  white-space: nowrap;
+  font-size: 0.89rem;
+}
+.fTable th,
+.fTable td {
+  font-size: 0.89rem;
+  padding: 11px 13px;
+  text-align: right;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line);
+}
+.fTable th:first-child,
+.fTable td:first-child {
+  text-align: left;
+}
+.fTable th {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  color: var(--muted);
+  font-weight: 500;
+}
+.fRow,
+.fButtons,
+.fSources {
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+.fRow {
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+  margin-top: 13px;
+  color: var(--body);
+  justify-content: space-between;
+}
+.fRow b {
+  color: var(--text);
+}
+.fRow button {
+  padding: 5px;
+}
+.fRow .fHighlight,
+.fMessage {
+  color: var(--gold);
+}
+.fMessage {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  background: var(--panel);
+  border-radius: 10px;
+  padding: 15px;
+}
+.fButtons {
+  font-size: 0.9rem;
+  margin: 12px 0 0;
+}
+.priceTools .fButtons {
+  margin: 0 0 0 auto;
+}
+.priceTools .axisModes {
+  display: flex;
+  gap: 2px;
+  background: var(--shade);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 3px;
+}
+.priceTools .axisModes button {
+  padding: 0 10px;
+  height: 29px;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .priceTools .fButtons:has(.axisModes) {
+    flex: 1 0 100%;
+    gap: 5px;
+    justify-content: space-between;
+  }
+  .priceTools .axisModes button {
+    font-size: 0.82rem;
+    padding-inline: 7px;
+  }
+  .priceTools .fButtons .fLink {
+    font-size: 0.82rem;
+  }
+}
+.fButtons input {
+  min-width: 0;
+  width: 132px;
+  background: var(--shade);
+  font: inherit;
+  padding: 9px;
+  border-radius: 8px;
+  border: 1px solid var(--grid);
+  color: var(--text);
+}
+.fButtons input:focus {
+  outline: 1px solid var(--purple);
+}
+.fAction {
+  padding: 10px 16px;
+  color: var(--purple);
+  font-weight: 620;
+  background: var(--glow);
+  border-radius: 8px;
+}
+.fSources {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.fSources a {
+  gap: 4px;
+}
+.fToast {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: min(600px, 92%);
+  width: max-content;
+  z-index: 110;
+  background: var(--control);
+  border: 1px solid var(--purple);
+  border-radius: 12px;
+  padding: 15px 20px;
+  box-shadow: 0 8px 32px #0004;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.fToast button {
+  color: var(--purple);
+  white-space: nowrap;
+  margin-left: 8px;
+}
+.fPlot {
+  scroll-margin: 12px;
+}
+.topBar nav {
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.topBar nav a {
+  flex-shrink: 0;
+}
+@media (max-width: 1200px) {
+  .topBar nav {
+    gap: 14px;
+  }
+  .topBar {
+    gap: 18px;
+  }
+  .topBar .src span {
+    display: none;
+  }
+  .fSignals strong {
+    font-size: 1rem;
+  }
+  .fTicker strong {
+    font-size: 0.96rem;
+  }
+}
+@media (max-width: 1100px) {
+  .topBar nav a > span:first-child {
+    display: none;
+  }
+  .topBar nav .shortNav {
+    display: inline;
+  }
+  .topBar nav {
+    gap: 18px;
+  }
+  .fSignals {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .fSignals > div {
+    padding: 0;
+    border: 0;
+  }
+  .fFields {
+    gap: 10px;
+  }
+  .fStats dd {
+    font-size: 0.96rem;
+  }
+}
+@media (max-width: 990px) {
+  .fTicker {
+    grid-template-columns: repeat(2, auto);
+    gap: 13px 32px;
+  }
+  .fPair {
+    grid-template-columns: 1fr;
+  }
+  .fFields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fStats {
+    gap: 14px;
+  }
+  .fTicker > div {
+    gap: 4px;
+  }
+}
+@media (max-width: 850px) {
+  .topBar {
+    gap: 0;
+  }
+  .topBar nav {
+    justify-content: space-between;
+    gap: 9px;
+  }
+}
+@media (max-width: 720px) {
+  .derivatives {
+    --fgap: 15px;
+  }
+  .fStack {
+    gap: 13px;
+  }
+  .fTop {
+    gap: 13px;
+  }
+  .fTicker {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .fPrice {
+    font-size: 1.75rem;
+  }
+  .fTicker strong {
+    font-size: 1rem;
+  }
+  .fTicker small {
+    font-size: 0.79rem;
+  }
+  .fTicker span {
+    font-size: 0.85rem;
+  }
+  .fTabs {
+    gap: 2px;
+    padding: 4px;
+  }
+  .fTabs a {
+    gap: 4px;
+    font-size: 0.875rem;
+    min-height: 37px;
+  }
+  .fTabs svg {
+    display: none;
+  }
+  .fSignals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fPanel h2,
+  .derivatives h2 {
+    font-size: 1rem;
+  }
+  .derivatives .planSetup {
+    padding: 14px 12px;
+  }
+  .fFields {
+    gap: 10px 8px;
+  }
+  .fFields:not(.testing) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .fEntry {
+    grid-column: 1/-1;
+  }
+  .fEntry label {
+    flex-direction: row;
+    align-items: center;
+    white-space: nowrap;
+  }
+  .fEntry .termValue {
+    flex: 1;
+  }
+  .fSignals > div:nth-child(3) {
+    grid-column: 1/-1;
+    order: 2;
+  }
+  .fButtons,
+  .fRow {
+    gap: 8px 10px;
+  }
+  .fLines div {
+    font-size: 0.875rem;
+  }
+  .fStats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .fTools button {
+    padding: 8px;
+  }
+  .fTicker > div {
+    gap: 3px;
+  }
+}
+@media (max-width: 520px) {
+  .topBar nav {
+    gap: 10px;
+  }
+  .topBar nav a {
+    font-size: 0.84rem;
+  }
+  .fFields:not(.testing) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fFields:not(.testing) > .term:nth-child(3) {
+    grid-column: 1/-1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .fFields .term:nth-child(3) .termValue {
+    width: 48%;
+  }
+  .fTabs a {
+    font-size: 0.83rem;
+    letter-spacing: -0.025em;
+  }
+  .fTabs b {
+    display: none;
+  }
+  .fTabs {
+    gap: 1px;
+  }
+  .fTicker {
+    gap: 10px;
+  }
+  .derivatives .fAsset .assetName {
+    column-gap: 6px;
+  }
+  .derivatives .assetName h1 {
+    font-size: 1.14rem;
+  }
+  .derivatives .fAsset .pair {
+    font-size: 0.75rem;
+  }
+  .fLiq small {
+    font-size: 0.79rem;
+  }
+  .fLiq {
+    gap: 6px;
+  }
+  .fLines div {
+    font-size: 0.85rem;
+  }
+  .fTools {
+    gap: 5px;
+  }
+  .fTools button {
+    padding-inline: 7px;
+  }
+  .fTop .fTime {
+    font-size: 0.82rem;
+  }
+  .fRow {
+    font-size: 0.86rem;
+  }
+  .fSelect select {
+    font-size: 0.81rem;
+    padding-left: 7px;
+  }
+  .derivatives .planActions {
+    gap: 7px;
+  }
+  .fStats dd {
+    font-size: 0.92rem;
+  }
+  .fPanel .fHeading {
+    gap: 7px;
+  }
+}
+@media (max-width: 390px) {
+  .fTools > svg,
+  .derivatives .assetName a {
+    display: none;
+  }
+  .fTabs a {
+    font-size: 0.79rem;
+  }
+  .fTicker strong {
+    font-size: 0.92rem;
+  }
+  .fPrice {
+    font-size: 1.55rem;
+  }
+  .fTools button {
+    font-size: 0.83rem;
+  }
+  .fLiq small {
+    margin-left: 0;
+  }
+  .topBar nav {
+    gap: 9px;
+  }
+}
+
+.fSettle {
+  display: flex;
+  gap: 5px 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin: 0 3px;
+  line-height: 1.45;
+}
+.fSettle b {
+  color: var(--body);
+  font-weight: 610;
+  margin: 0 5px;
+}
+.derivatives .fxNote {
+  margin: 0;
+}
+.derivatives .fButtons label {
+  flex-wrap: wrap;
+}
+.fFields .termValue b {
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  .derivatives {
+    padding-top: 18px;
+  }
+  .fSettle {
+    font-size: 0.79rem;
+    margin: 0;
+  }
+}

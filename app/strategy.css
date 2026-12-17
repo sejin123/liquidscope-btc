@@ -1,0 +1,112 @@
+.strategyCompare {
+  margin-top: 18px;
+  padding: 16px;
+  background: var(--shade);
+  border-radius: 11px;
+  color: var(--body);
+  font-size: 0.9rem;
+}
+.strategyHeading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+.strategyHeading h3 {
+  color: var(--text);
+  font-size: 1rem;
+}
+.strategyHeading span,
+.strategyCompare p,
+.strategyCompare dt {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.strategyTable {
+  margin-top: 8px;
+  overflow-x: auto;
+}
+.strategyCompare table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+.strategyCompare th,
+.strategyCompare td {
+  padding: 8px 6px;
+  text-align: right;
+  font-weight: 550;
+}
+.strategyCompare th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+.strategyCompare :is(th, td):last-child {
+  padding-right: 0;
+  font-weight: 650;
+}
+.strategyCompare tr {
+  border-bottom: 1px solid var(--line);
+}
+.strategyCompare thead th {
+  color: var(--muted);
+}
+.strategyCompare thead th:nth-child(2) {
+  color: var(--purple);
+}
+.strategyCompare tbody td:nth-child(2),
+.strategyCompare dd {
+  color: var(--text);
+  font-weight: 680;
+}
+.strategyCompare p {
+  margin: 9px 0 14px;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+.strategyCompare dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.strategyCompare dl div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.strategyIntervals {
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.strategyIntervals h4 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+.strategyIntervals p {
+  margin-bottom: 0;
+}
+@media (max-width: 520px) {
+  .strategyCompare {
+    padding: 13px 10px;
+    font-size: 0.81rem;
+  }
+  .strategyCompare :is(th, td) {
+    padding-inline: 3px;
+  }
+  .strategyCompare dl {
+    gap: 8px 13px;
+  }
+  .strategyCompare :is(dt, p, .strategyHeading span) {
+    font-size: 0.8rem;
+  }
+  .strategyIntervals dl {
+    justify-content: space-between;
+  }
+  .strategyIntervals dl div {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

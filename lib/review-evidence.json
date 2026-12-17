@@ -1,0 +1,926 @@
+{
+  "pair": [
+    {
+      "day": "2026-12-15",
+      "queriedAt": "2026-12-15T00:11:14.473Z",
+      "sourceAt": "2026-12-14T22:00:00.000Z",
+      "sourceUrl": "https://xoomar.com/api/markets/liquidations/history?symbol=BTCUSDT&limit=48",
+      "unit": "USD",
+      "total": 477306266671,
+      "long": 454741542160,
+      "short": 22564724511,
+      "count": 2491
+    },
+    {
+      "day": "2026-12-16",
+      "queriedAt": "2026-12-16T00:10:47.048Z",
+      "sourceAt": "2026-12-15T22:00:00.000Z",
+      "sourceUrl": "https://xoomar.com/api/markets/liquidations/history?symbol=BTCUSDT&limit=48",
+      "unit": "USD",
+      "total": 344329846213,
+      "long": 158429259174,
+      "short": 185900587039,
+      "count": 4052
+    }
+  ],
+  "snaps": [
+    {
+      "day": "2026-12-15",
+      "queriedAt": "2026-12-15T00:11:14.473Z",
+      "sourceAt": "2026-12-14T22:00:00.000Z",
+      "sourceUrl": "https://xoomar.com/api/markets/liquidations/history?symbol=BTCUSDT&limit=48",
+      "unit": "USD",
+      "total": 477306266671,
+      "long": 454741542160,
+      "short": 22564724511,
+      "count": 2491,
+      "evidence": {
+        "data": [
+          {
+            "hour": "2026-12-12T23:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 614138.8623,
+            "shortUsd": 361180.6145,
+            "totalUsd": 975319.4768,
+            "count": 147,
+            "maxSingleUsd": 351078.0109
+          },
+          {
+            "hour": "2026-12-13T00:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 47.743,
+            "shortUsd": 301903.8441,
+            "totalUsd": 301951.5871,
+            "count": 36,
+            "maxSingleUsd": 241760.4781
+          },
+          {
+            "hour": "2026-12-13T01:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 0,
+            "shortUsd": 100155.912,
+            "totalUsd": 100155.912,
+            "count": 29,
+            "maxSingleUsd": 52534.6558
+          },
+          {
+            "hour": "2026-12-13T02:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 0,
+            "shortUsd": 615399.5403,
+            "totalUsd": 615399.5403,
+            "count": 5,
+            "maxSingleUsd": 610481.9643
+          },
+          {
+            "hour": "2026-12-13T03:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 618.5524,
+            "shortUsd": 394485.7408,
+            "totalUsd": 395104.2932,
+            "count": 65,
+            "maxSingleUsd": 100751.6985
+          },
+          {
+            "hour": "2026-12-13T04:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 0,
+            "shortUsd": 21782.9978,
+            "totalUsd": 21782.9978,
+            "count": 10,
+            "maxSingleUsd": 10109.0467
+          },
+          {
+            "hour": "2026-12-13T05:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 95414.0195,
+            "shortUsd": 1599285.8042,
+            "totalUsd": 1694699.8237,
+            "count": 151,
+            "maxSingleUsd": 484654.55
+          },
+          {
+            "hour": "2026-12-13T06:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 17914.5278,
+            "shortUsd": 60220.1618,
+            "totalUsd": 78134.6896,
+            "count": 38,
+            "maxSingleUsd": 17918.5705
+          },
+          {
+            "hour": "2026-12-13T07:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 29499.845,
+            "shortUsd": 43512.3014,
+            "totalUsd": 73012.1464,
+            "count": 51,
+            "maxSingleUsd": 12924.9962
+          },
+          {
+            "hour": "2026-12-13T08:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 318472.3354,
+            "shortUsd": 1371.8647,
+            "totalUsd": 319844.2001,
+            "count": 66,
+            "maxSingleUsd": 115198.081
+          },
+          {
+            "hour": "2026-12-13T09:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 63147.3238,
+            "shortUsd": 3948.1424,
+            "totalUsd": 67095.4662,
+            "count": 24,
+            "maxSingleUsd": 26324.9201
+          },
+          {
+            "hour": "2026-12-13T10:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1525488.8027,
+            "shortUsd": 16054.5612,
+            "totalUsd": 1541543.3639,
+            "count": 209,
+            "maxSingleUsd": 497603.2948
+          },
+          {
+            "hour": "2026-12-13T11:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 115422.3139,
+            "shortUsd": 43210.6755,
+            "totalUsd": 158632.9894,
+            "count": 42,
+            "maxSingleUsd": 50372.775
+          },
+          {
+            "hour": "2026-12-13T12:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 62638.2239,
+            "shortUsd": 8276.7469,
+            "totalUsd": 70914.9708,
+            "count": 30,
+            "maxSingleUsd": 19044.2
+          },
+          {
+            "hour": "2026-12-13T13:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 42844.2761,
+            "shortUsd": 411699.9872,
+            "totalUsd": 454544.2633,
+            "count": 78,
+            "maxSingleUsd": 164884.3834
+          },
+          {
+            "hour": "2026-12-13T14:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 59128.4776,
+            "shortUsd": 44964.0541,
+            "totalUsd": 104092.5317,
+            "count": 25,
+            "maxSingleUsd": 30499.7075
+          },
+          {
+            "hour": "2026-12-13T15:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 62804.7155,
+            "shortUsd": 9955.9807,
+            "totalUsd": 72760.6962,
+            "count": 32,
+            "maxSingleUsd": 21990.1149
+          },
+          {
+            "hour": "2026-12-13T16:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 316277.5699,
+            "shortUsd": 277.7073,
+            "totalUsd": 316555.2772,
+            "count": 97,
+            "maxSingleUsd": 30652.2385
+          },
+          {
+            "hour": "2026-12-13T17:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 0,
+            "shortUsd": 191713.997,
+            "totalUsd": 191713.997,
+            "count": 41,
+            "maxSingleUsd": 38894.2779
+          },
+          {
+            "hour": "2026-12-13T18:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2532.3823,
+            "shortUsd": 103081.4537,
+            "totalUsd": 105613.836,
+            "count": 37,
+            "maxSingleUsd": 22554.1838
+          },
+          {
+            "hour": "2026-12-13T19:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2564.7124,
+            "shortUsd": 100.7593,
+            "totalUsd": 2665.4717,
+            "count": 3,
+            "maxSingleUsd": 2492.8384
+          },
+          {
+            "hour": "2026-12-13T20:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 4991.708,
+            "shortUsd": 172.9181,
+            "totalUsd": 5164.6261,
+            "count": 4,
+            "maxSingleUsd": 3498.1859
+          },
+          {
+            "hour": "2026-12-13T21:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 128316.2729,
+            "shortUsd": 0,
+            "totalUsd": 128316.2729,
+            "count": 16,
+            "maxSingleUsd": 90133.6968
+          },
+          {
+            "hour": "2026-12-13T22:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 202047.5674,
+            "shortUsd": 19373.8107,
+            "totalUsd": 221421.3781,
+            "count": 49,
+            "maxSingleUsd": 33363.75
+          },
+          {
+            "hour": "2026-12-13T23:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 356416.4236,
+            "shortUsd": 33728.4056,
+            "totalUsd": 390144.8292,
+            "count": 31,
+            "maxSingleUsd": 342631.9653
+          },
+          {
+            "hour": "2026-12-14T00:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 96150.1279,
+            "shortUsd": 130812.4168,
+            "totalUsd": 226962.5447,
+            "count": 61,
+            "maxSingleUsd": 47552.4413
+          },
+          {
+            "hour": "2026-12-14T01:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1555317.0744,
+            "shortUsd": 2964.5283,
+            "totalUsd": 1558281.6027,
+            "count": 215,
+            "maxSingleUsd": 435645.1588
+          },
+          {
+            "hour": "2026-12-14T02:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 269110.5477,
+            "shortUsd": 660065.0247,
+            "totalUsd": 929175.5724,
+            "count": 126,
+            "maxSingleUsd": 159830.4744
+          },
+          {
+            "hour": "2026-12-14T03:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 272204.0855,
+            "shortUsd": 27320.9295,
+            "totalUsd": 299525.015,
+            "count": 84,
+            "maxSingleUsd": 93975.5681
+          },
+          {
+            "hour": "2026-12-14T04:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 43009.4222,
+            "shortUsd": 13346.5997,
+            "totalUsd": 56356.0219,
+            "count": 32,
+            "maxSingleUsd": 9011.016
+          },
+          {
+            "hour": "2026-12-14T05:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1181.8522,
+            "shortUsd": 164961.829,
+            "totalUsd": 166143.6812,
+            "count": 14,
+            "maxSingleUsd": 134002.2926
+          },
+          {
+            "hour": "2026-12-14T06:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 52562.1154,
+            "shortUsd": 95369.0515,
+            "totalUsd": 147931.1669,
+            "count": 47,
+            "maxSingleUsd": 45743.728
+          },
+          {
+            "hour": "2026-12-14T07:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 425397.4241,
+            "shortUsd": 11443.2273,
+            "totalUsd": 436840.6514,
+            "count": 65,
+            "maxSingleUsd": 91857.5735
+          },
+          {
+            "hour": "2026-12-14T08:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1409102.2762,
+            "shortUsd": 3074.0475,
+            "totalUsd": 1412176.3237,
+            "count": 229,
+            "maxSingleUsd": 151794.5303
+          },
+          {
+            "hour": "2026-12-14T09:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 454277.9601,
+            "shortUsd": 69816.223,
+            "totalUsd": 524094.1831,
+            "count": 81,
+            "maxSingleUsd": 74999.0801
+          },
+          {
+            "hour": "2026-12-14T10:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 18465.6919,
+            "shortUsd": 15439.2752,
+            "totalUsd": 33904.9671,
+            "count": 15,
+            "maxSingleUsd": 15038.9379
+          },
+          {
+            "hour": "2026-12-14T11:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 13160033.5294,
+            "shortUsd": 19408.2287,
+            "totalUsd": 13179441.7581,
+            "count": 60,
+            "maxSingleUsd": 12818505.6112
+          },
+          {
+            "hour": "2026-12-14T12:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 78116.1168,
+            "shortUsd": 539.656,
+            "totalUsd": 78655.7728,
+            "count": 12,
+            "maxSingleUsd": 46771.4
+          },
+          {
+            "hour": "2026-12-14T13:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 76661.598,
+            "shortUsd": 196346.5487,
+            "totalUsd": 273008.1467,
+            "count": 83,
+            "maxSingleUsd": 55684.3231
+          },
+          {
+            "hour": "2026-12-14T14:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 802376.631,
+            "shortUsd": 14119.8605,
+            "totalUsd": 816496.4915,
+            "count": 155,
+            "maxSingleUsd": 205988.3999
+          },
+          {
+            "hour": "2026-12-14T15:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 302623.6121,
+            "shortUsd": 308531.698,
+            "totalUsd": 611155.3101,
+            "count": 181,
+            "maxSingleUsd": 133074.21
+          },
+          {
+            "hour": "2026-12-14T16:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2012724.7285,
+            "shortUsd": 134983.0527,
+            "totalUsd": 2147707.7812,
+            "count": 260,
+            "maxSingleUsd": 456688.2701
+          },
+          {
+            "hour": "2026-12-14T17:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 198286.3726,
+            "shortUsd": 198028.3222,
+            "totalUsd": 396314.6948,
+            "count": 64,
+            "maxSingleUsd": 187593.75
+          },
+          {
+            "hour": "2026-12-14T18:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1328237.5565,
+            "shortUsd": 13807.1157,
+            "totalUsd": 1342044.6722,
+            "count": 81,
+            "maxSingleUsd": 604018.3683
+          },
+          {
+            "hour": "2026-12-14T19:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2172.0449,
+            "shortUsd": 6960.103,
+            "totalUsd": 9132.1479,
+            "count": 12,
+            "maxSingleUsd": 3343.9476
+          },
+          {
+            "hour": "2026-12-14T20:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1059013.4952,
+            "shortUsd": 20025.9519,
+            "totalUsd": 1079039.4471,
+            "count": 78,
+            "maxSingleUsd": 474222.5776
+          },
+          {
+            "hour": "2026-12-14T21:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 15596652.4516,
+            "shortUsd": 71939.3448,
+            "totalUsd": 15668591.7964,
+            "count": 165,
+            "maxSingleUsd": 4997473.5076
+          },
+          {
+            "hour": "2026-12-14T22:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 5904061.0782,
+            "shortUsd": 43441.0108,
+            "totalUsd": 5947502.089,
+            "count": 340,
+            "maxSingleUsd": 1823624
+          }
+        ],
+        "updatedAt": "2026-12-14T22:00:00.000Z",
+        "source": "xoomar.com"
+      }
+    },
+    {
+      "day": "2026-12-16",
+      "queriedAt": "2026-12-16T00:10:47.048Z",
+      "sourceAt": "2026-12-15T22:00:00.000Z",
+      "sourceUrl": "https://xoomar.com/api/markets/liquidations/history?symbol=BTCUSDT&limit=48",
+      "unit": "USD",
+      "total": 344329846213,
+      "long": 158429259174,
+      "short": 185900587039,
+      "count": 4052,
+      "evidence": {
+        "data": [
+          {
+            "hour": "2026-12-13T23:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 356416.4236,
+            "shortUsd": 33728.4056,
+            "totalUsd": 390144.8292,
+            "count": 31,
+            "maxSingleUsd": 342631.9653
+          },
+          {
+            "hour": "2026-12-14T00:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 96150.1279,
+            "shortUsd": 130812.4168,
+            "totalUsd": 226962.5447,
+            "count": 61,
+            "maxSingleUsd": 47552.4413
+          },
+          {
+            "hour": "2026-12-14T01:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1555317.0744,
+            "shortUsd": 2964.5283,
+            "totalUsd": 1558281.6027,
+            "count": 215,
+            "maxSingleUsd": 435645.1588
+          },
+          {
+            "hour": "2026-12-14T02:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 269110.5477,
+            "shortUsd": 660065.0247,
+            "totalUsd": 929175.5724,
+            "count": 126,
+            "maxSingleUsd": 159830.4744
+          },
+          {
+            "hour": "2026-12-14T03:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 272204.0855,
+            "shortUsd": 27320.9295,
+            "totalUsd": 299525.015,
+            "count": 84,
+            "maxSingleUsd": 93975.5681
+          },
+          {
+            "hour": "2026-12-14T04:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 43009.4222,
+            "shortUsd": 13346.5997,
+            "totalUsd": 56356.0219,
+            "count": 32,
+            "maxSingleUsd": 9011.016
+          },
+          {
+            "hour": "2026-12-14T05:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1181.8522,
+            "shortUsd": 164961.829,
+            "totalUsd": 166143.6812,
+            "count": 14,
+            "maxSingleUsd": 134002.2926
+          },
+          {
+            "hour": "2026-12-14T06:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 52562.1154,
+            "shortUsd": 95369.0515,
+            "totalUsd": 147931.1669,
+            "count": 47,
+            "maxSingleUsd": 45743.728
+          },
+          {
+            "hour": "2026-12-14T07:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 425397.4241,
+            "shortUsd": 11443.2273,
+            "totalUsd": 436840.6514,
+            "count": 65,
+            "maxSingleUsd": 91857.5735
+          },
+          {
+            "hour": "2026-12-14T08:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1409102.2762,
+            "shortUsd": 3074.0475,
+            "totalUsd": 1412176.3237,
+            "count": 229,
+            "maxSingleUsd": 151794.5303
+          },
+          {
+            "hour": "2026-12-14T09:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 454277.9601,
+            "shortUsd": 69816.223,
+            "totalUsd": 524094.1831,
+            "count": 81,
+            "maxSingleUsd": 74999.0801
+          },
+          {
+            "hour": "2026-12-14T10:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 18465.6919,
+            "shortUsd": 15439.2752,
+            "totalUsd": 33904.9671,
+            "count": 15,
+            "maxSingleUsd": 15038.9379
+          },
+          {
+            "hour": "2026-12-14T11:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 13160033.5294,
+            "shortUsd": 19408.2287,
+            "totalUsd": 13179441.7581,
+            "count": 60,
+            "maxSingleUsd": 12818505.6112
+          },
+          {
+            "hour": "2026-12-14T12:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 78116.1168,
+            "shortUsd": 539.656,
+            "totalUsd": 78655.7728,
+            "count": 12,
+            "maxSingleUsd": 46771.4
+          },
+          {
+            "hour": "2026-12-14T13:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 76661.598,
+            "shortUsd": 196346.5487,
+            "totalUsd": 273008.1467,
+            "count": 83,
+            "maxSingleUsd": 55684.3231
+          },
+          {
+            "hour": "2026-12-14T14:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 802376.631,
+            "shortUsd": 14119.8605,
+            "totalUsd": 816496.4915,
+            "count": 155,
+            "maxSingleUsd": 205988.3999
+          },
+          {
+            "hour": "2026-12-14T15:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 302623.6121,
+            "shortUsd": 308531.698,
+            "totalUsd": 611155.3101,
+            "count": 181,
+            "maxSingleUsd": 133074.21
+          },
+          {
+            "hour": "2026-12-14T16:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2012724.7285,
+            "shortUsd": 134983.0527,
+            "totalUsd": 2147707.7812,
+            "count": 260,
+            "maxSingleUsd": 456688.2701
+          },
+          {
+            "hour": "2026-12-14T17:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 271529.9431,
+            "shortUsd": 199818.0839,
+            "totalUsd": 471348.027,
+            "count": 67,
+            "maxSingleUsd": 187593.75
+          },
+          {
+            "hour": "2026-12-14T18:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1333397.2825,
+            "shortUsd": 15583.1255,
+            "totalUsd": 1348980.408,
+            "count": 87,
+            "maxSingleUsd": 604018.3683
+          },
+          {
+            "hour": "2026-12-14T19:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2172.0449,
+            "shortUsd": 6960.103,
+            "totalUsd": 9132.1479,
+            "count": 12,
+            "maxSingleUsd": 3343.9476
+          },
+          {
+            "hour": "2026-12-14T20:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1080430.9651,
+            "shortUsd": 20025.9519,
+            "totalUsd": 1100456.917,
+            "count": 87,
+            "maxSingleUsd": 474222.5776
+          },
+          {
+            "hour": "2026-12-14T21:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 16461412.4651,
+            "shortUsd": 136541.2907,
+            "totalUsd": 16597953.7558,
+            "count": 191,
+            "maxSingleUsd": 4997473.5076
+          },
+          {
+            "hour": "2026-12-14T22:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 7599090.1943,
+            "shortUsd": 90719.5289,
+            "totalUsd": 7689809.7232,
+            "count": 546,
+            "maxSingleUsd": 1823624
+          },
+          {
+            "hour": "2026-12-14T23:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 4853.7246,
+            "shortUsd": 584431.4583,
+            "totalUsd": 589285.1829,
+            "count": 103,
+            "maxSingleUsd": 273610.6912
+          },
+          {
+            "hour": "2026-12-15T00:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 26021.2643,
+            "shortUsd": 195793.5621,
+            "totalUsd": 221814.8264,
+            "count": 37,
+            "maxSingleUsd": 165807.8618
+          },
+          {
+            "hour": "2026-12-15T01:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 92041.9644,
+            "shortUsd": 4846.7377,
+            "totalUsd": 96888.7021,
+            "count": 54,
+            "maxSingleUsd": 13806.9083
+          },
+          {
+            "hour": "2026-12-15T02:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 358713.6378,
+            "shortUsd": 18554.2569,
+            "totalUsd": 377267.8947,
+            "count": 143,
+            "maxSingleUsd": 33500.2677
+          },
+          {
+            "hour": "2026-12-15T03:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 405517.6527,
+            "shortUsd": 25104.2337,
+            "totalUsd": 430621.8864,
+            "count": 93,
+            "maxSingleUsd": 113026.5
+          },
+          {
+            "hour": "2026-12-15T04:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2031483.4273,
+            "shortUsd": 402874.148,
+            "totalUsd": 2434357.5753,
+            "count": 378,
+            "maxSingleUsd": 449561
+          },
+          {
+            "hour": "2026-12-15T05:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2314135.3525,
+            "shortUsd": 1258.4493,
+            "totalUsd": 2315393.8018,
+            "count": 202,
+            "maxSingleUsd": 548080.3614
+          },
+          {
+            "hour": "2026-12-15T06:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 3965930.3265,
+            "shortUsd": 10213.4046,
+            "totalUsd": 3976143.7311,
+            "count": 541,
+            "maxSingleUsd": 512338.0014
+          },
+          {
+            "hour": "2026-12-15T07:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 91687.6519,
+            "shortUsd": 2872442.3312,
+            "totalUsd": 2964129.9831,
+            "count": 220,
+            "maxSingleUsd": 1107282.294
+          },
+          {
+            "hour": "2026-12-15T08:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 1348189.0066,
+            "shortUsd": 1308264.5919,
+            "totalUsd": 2656453.5985,
+            "count": 360,
+            "maxSingleUsd": 702607.009
+          },
+          {
+            "hour": "2026-12-15T09:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 7584.3097,
+            "shortUsd": 482719.8485,
+            "totalUsd": 490304.1582,
+            "count": 81,
+            "maxSingleUsd": 80370.2987
+          },
+          {
+            "hour": "2026-12-15T10:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 228984.8374,
+            "shortUsd": 1786570.1402,
+            "totalUsd": 2015554.9776,
+            "count": 169,
+            "maxSingleUsd": 581805.352
+          },
+          {
+            "hour": "2026-12-15T11:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 9275.9824,
+            "shortUsd": 150812.8263,
+            "totalUsd": 160088.8087,
+            "count": 84,
+            "maxSingleUsd": 21788.0246
+          },
+          {
+            "hour": "2026-12-15T12:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 142208.4845,
+            "shortUsd": 8274237.6813,
+            "totalUsd": 8416446.1658,
+            "count": 171,
+            "maxSingleUsd": 3648329.5717
+          },
+          {
+            "hour": "2026-12-15T13:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 206829.9576,
+            "shortUsd": 65750.5107,
+            "totalUsd": 272580.4683,
+            "count": 69,
+            "maxSingleUsd": 56496.5249
+          },
+          {
+            "hour": "2026-12-15T14:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 2335331.8531,
+            "shortUsd": 363422.1095,
+            "totalUsd": 2698753.9626,
+            "count": 408,
+            "maxSingleUsd": 300314.5625
+          },
+          {
+            "hour": "2026-12-15T15:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 896789.0762,
+            "shortUsd": 498929.8096,
+            "totalUsd": 1395718.8858,
+            "count": 288,
+            "maxSingleUsd": 236158.5291
+          },
+          {
+            "hour": "2026-12-15T16:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 309730.6561,
+            "shortUsd": 166836.4615,
+            "totalUsd": 476567.1176,
+            "count": 122,
+            "maxSingleUsd": 64104.2285
+          },
+          {
+            "hour": "2026-12-15T17:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 26451.0675,
+            "shortUsd": 205610.3463,
+            "totalUsd": 232061.4138,
+            "count": 50,
+            "maxSingleUsd": 64518.3453
+          },
+          {
+            "hour": "2026-12-15T18:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 583430.4285,
+            "shortUsd": 1010771.4915,
+            "totalUsd": 1594201.92,
+            "count": 272,
+            "maxSingleUsd": 254776.6448
+          },
+          {
+            "hour": "2026-12-15T19:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 20443.4712,
+            "shortUsd": 152936.1315,
+            "totalUsd": 173379.6027,
+            "count": 65,
+            "maxSingleUsd": 30144.84
+          },
+          {
+            "hour": "2026-12-15T20:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 28785.6043,
+            "shortUsd": 4317.9183,
+            "totalUsd": 33103.5226,
+            "count": 33,
+            "maxSingleUsd": 4021.1021
+          },
+          {
+            "hour": "2026-12-15T21:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 116199.7943,
+            "shortUsd": 0,
+            "totalUsd": 116199.7943,
+            "count": 36,
+            "maxSingleUsd": 37745.2565
+          },
+          {
+            "hour": "2026-12-15T22:00:00.000Z",
+            "symbol": "BTCUSDT",
+            "longUsd": 292306.386,
+            "shortUsd": 3360.255,
+            "totalUsd": 295666.641,
+            "count": 73,
+            "maxSingleUsd": 65590.3671
+          }
+        ],
+        "updatedAt": "2026-12-15T22:00:00.000Z",
+        "source": "xoomar.com"
+      }
+    }
+  ]
+}

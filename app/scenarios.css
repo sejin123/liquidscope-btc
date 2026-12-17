@@ -1,0 +1,615 @@
+.assetSummary .quoteStatus {
+  flex-wrap: wrap;
+  row-gap: 8px;
+}
+.planSwitch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 6px;
+  border-radius: 8px;
+  color: var(--purple);
+  background: var(--glow);
+  padding: 7px 11px;
+  font-size: 0.895rem;
+  font-weight: 640;
+  white-space: nowrap;
+}
+.planSwitch:hover {
+  background: color-mix(in srgb, var(--purple) 22%, transparent);
+}
+.simulator {
+  scroll-margin: 18px;
+  margin-bottom: 20px;
+}
+.planSetup {
+  padding: 17px 22px 13px;
+}
+.planHeading,
+.planActions,
+.termValue,
+.multiple,
+.planActions label,
+.customBar,
+.entryOverride,
+.entryOverride label,
+.entryOverride label span,
+.caseHeader,
+.caseHeader h3,
+.breakEven,
+.planCaption,
+.mathDetails summary,
+.guideBar,
+.mathLinks,
+.planPause {
+  display: flex;
+  align-items: center;
+}
+.planHeading,
+.caseHeader,
+.breakEven,
+.customBar {
+  justify-content: space-between;
+  gap: 12px;
+}
+.planHeading h2 svg {
+  color: var(--accent);
+}
+.planActions {
+  gap: 15px;
+}
+.planActions label {
+  position: relative;
+}
+.planActions select {
+  appearance: none;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 550;
+  border: 1px solid var(--grid);
+  background: var(--control);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 7px 28px 7px 12px;
+}
+.planActions label svg {
+  pointer-events: none;
+  position: absolute;
+  right: 8px;
+  color: var(--muted);
+}
+.planActions button {
+  color: var(--body);
+  font-size: 0.88rem;
+}
+.termGrid {
+  display: grid;
+  grid-template-columns: minmax(324px, 2.12fr) repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 14px 0;
+}
+.leverageGroup {
+  display: grid;
+  grid-template-columns: minmax(66px, 0.78fr) 2.5fr;
+  align-items: end;
+  gap: 11px;
+}
+.term {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 0.885rem;
+  color: var(--body);
+}
+.termValue,
+.entryOverride label span {
+  gap: 6px;
+  height: 39px;
+  background: var(--shade);
+  border: 1px solid var(--grid);
+  border-radius: 8px;
+  padding: 0 11px;
+  min-width: 0;
+  color: var(--muted);
+}
+.simulator input {
+  min-width: 0;
+  width: 100%;
+  appearance: textfield;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  outline: 0;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-variant-numeric: tabular-nums;
+}
+.simulator input::-webkit-inner-spin-button,
+.simulator input::-webkit-outer-spin-button {
+  appearance: none;
+}
+.termValue:focus-within,
+.entryOverride label span:focus-within {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 2px var(--glow);
+}
+.termValue b {
+  font-weight: 550;
+}
+.multiple {
+  gap: 3px;
+  background: var(--shade);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 3px;
+  height: 39px;
+}
+.multiple button {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+.multiple button:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+.multiple button[aria-pressed="true"],
+.caseHeader button[aria-pressed="true"] {
+  color: var(--purple);
+  background: var(--glow);
+}
+.customBar {
+  border-top: 1px solid var(--line);
+  padding-top: 11px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 0.835rem;
+}
+.entryOverride,
+.entryOverride label {
+  gap: 8px;
+  white-space: nowrap;
+}
+.entryOverride label {
+  font-size: 0.86rem;
+  color: var(--body);
+}
+.entryOverride label span {
+  height: 33px;
+  font-size: 0.78rem;
+  width: 150px;
+  padding-inline: 9px;
+}
+.entryOverride input {
+  font-size: 0.9rem;
+  font-weight: 520;
+}
+.entryOverride input::placeholder {
+  color: var(--muted);
+}
+.entryOverride button,
+.guideBar button {
+  font-size: 0.85rem;
+  color: var(--purple);
+  font-weight: 550;
+  padding: 6px;
+}
+.entryOverride button:hover,
+.guideBar button:hover {
+  text-decoration: underline;
+}
+.priceCases {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+  margin-top: 14px;
+}
+.casePrice {
+  --side: var(--green);
+  background:
+    linear-gradient(
+      120deg,
+      color-mix(in srgb, var(--side) 6%, transparent),
+      transparent 57%
+    ),
+    var(--panel);
+  border-radius: 15px;
+  border: 1px solid var(--line);
+  padding: 17px 21px 15px;
+}
+.casePrice.short {
+  --side: var(--red);
+}
+.casePrice.showPrices {
+  border-color: color-mix(in srgb, var(--side) 60%, var(--grid));
+}
+.caseHeader h3,
+.casePrice > h3 {
+  color: var(--side);
+  gap: 9px;
+  font-size: 1.17rem;
+  font-weight: 710;
+  margin: 0;
+}
+.caseHeader h3 span {
+  font-weight: 630;
+  letter-spacing: 0.04em;
+  font-size: 0.775rem;
+  padding: 3px 7px;
+  background: color-mix(in srgb, var(--side) 11%, transparent);
+  border-radius: 5px;
+}
+.caseHeader button {
+  border: 1px solid var(--grid);
+  border-radius: 7px;
+  padding: 6px 10px;
+  font-size: 0.86rem;
+  color: var(--body);
+  font-weight: 540;
+}
+.caseHeader button:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+.pricePoints {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 17px 0;
+}
+.pricePoints > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pricePoints span,
+.pricePoints small,
+.breakEven,
+.caseHints {
+  color: var(--muted);
+  font-size: 0.865rem;
+}
+.pricePoints strong {
+  font-size: clamp(1.04rem, 1.52vw, 1.28rem);
+  letter-spacing: -0.02em;
+  font-weight: 680;
+  white-space: nowrap;
+}
+.pricePoints small {
+  font-size: 0.8rem;
+}
+.breakEven {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+  gap: 5px 13px;
+}
+.breakEven b,
+.rangeFacts b {
+  font-weight: 560;
+  color: var(--body);
+  margin-left: 3px;
+}
+.caseHints {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.825rem;
+  line-height: 1.5;
+  margin-top: 9px;
+}
+.caseHints .caution,
+.planPause {
+  color: var(--btc);
+}
+.planPause {
+  background: var(--panel);
+  padding: 21px;
+  border-radius: 14px;
+  gap: 10px;
+  margin-top: 13px;
+  line-height: 1.55;
+}
+.planCaption {
+  gap: 7px;
+  line-height: 1.6;
+  font-size: 0.875rem;
+  margin: 13px 2px 5px;
+  color: var(--body);
+}
+.planCaption svg,
+.planPause svg {
+  flex-shrink: 0;
+}
+.mathDetails {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.mathDetails summary {
+  cursor: pointer;
+  list-style: none;
+  gap: 6px;
+  color: var(--purple);
+  width: fit-content;
+  padding: 4px 0;
+}
+.mathDetails summary::-webkit-details-marker {
+  display: none;
+}
+.mathDetails summary span {
+  color: var(--muted);
+  margin-left: 5px;
+  font-size: 0.85rem;
+}
+.mathDetails[open] summary svg {
+  transform: rotate(90deg);
+}
+.mathDetails > div {
+  padding: 13px 17px;
+  border-radius: 12px;
+  background: var(--panel);
+  margin: 7px 0;
+  color: var(--body);
+}
+.mathDetails p + p {
+  margin-top: 10px;
+}
+.mathLinks {
+  gap: 8px 20px;
+  flex-wrap: wrap;
+}
+.mathLinks a {
+  color: var(--purple);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.guideBar {
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  background: var(--glow);
+  padding: 8px 21px;
+  font-size: 0.91rem;
+  font-weight: 560;
+}
+.guideBar b {
+  color: var(--purple);
+  font-size: 0.88rem;
+}
+.guideBar button:first-of-type {
+  margin-left: auto;
+}
+.prices .terminal {
+  scroll-margin: 12px;
+}
+@media (max-width: 1080px) {
+  .pricePoints strong {
+    font-size: 1.01rem;
+  }
+  .casePrice {
+    padding: 14px;
+  }
+  .pricePoints small {
+    font-size: 0.765rem;
+  }
+  .termGrid {
+    gap: 13px;
+  }
+  .planSetup {
+    padding: 15px 17px;
+  }
+  .priceCases {
+    gap: 13px;
+  }
+}
+@media (max-width: 920px) {
+  .termGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .leverageGroup {
+    grid-column: 1/-1;
+    grid-template-columns: 1fr 2.09fr;
+    gap: 13px;
+  }
+  .customBar {
+    gap: 9px;
+  }
+  .priceCases {
+    grid-template-columns: 1fr;
+  }
+  .pricePoints strong {
+    font-size: 1.2rem;
+  }
+  .casePrice {
+    padding: 15px 21px;
+  }
+  .guideBar {
+    gap: 6px 13px;
+    padding: 9px 13px;
+  }
+}
+@media (max-width: 600px) {
+  .simulator {
+    margin-bottom: 13px;
+    scroll-margin: 6px;
+  }
+  .planSetup {
+    padding: 14px 12px;
+  }
+  .planHeading {
+    gap: 4px;
+  }
+  .planHeading h2 {
+    font-size: 1rem;
+    gap: 6px;
+  }
+  .planActions {
+    gap: 10px;
+  }
+  .planActions button span {
+    display: none;
+  }
+  .planActions select {
+    font-size: 0.84rem;
+    padding: 6px 23px 6px 8px;
+  }
+  .planActions label svg {
+    right: 5px;
+  }
+  .termGrid {
+    gap: 10px 7px;
+    margin-top: 12px;
+  }
+  .term {
+    font-size: 0.805rem;
+  }
+  .termValue {
+    padding: 0 8px;
+    height: 37px;
+  }
+  .leverageGroup {
+    grid-template-columns: 64px 1fr;
+    gap: 7px;
+  }
+  .multiple {
+    gap: 1px;
+    height: 37px;
+  }
+  .multiple button {
+    font-size: 0.82rem;
+  }
+  .entryOverride label span {
+    width: 132px;
+  }
+  .entryOverride,
+  .entryOverride label {
+    gap: 5px;
+  }
+  .entryOverride {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .entryOverride label,
+  .entryOverride button {
+    font-size: 0.805rem;
+  }
+  .entryOverride button {
+    padding-inline: 2px;
+  }
+  .customBar {
+    font-size: 0.8rem;
+  }
+  .priceCases {
+    gap: 11px;
+    margin-top: 10px;
+  }
+  .casePrice {
+    padding: 13px;
+  }
+  .pricePoints {
+    margin: 13px 0;
+    gap: 6px;
+  }
+  .pricePoints > div {
+    gap: 5px;
+  }
+  .pricePoints span {
+    font-size: 0.81rem;
+  }
+  .pricePoints strong {
+    font-size: clamp(0.89rem, 3.8vw, 1.08rem);
+  }
+  .pricePoints small {
+    font-size: 0.76rem;
+  }
+  .caseHeader button {
+    font-size: 0.81rem;
+  }
+  .breakEven,
+  .caseHints {
+    font-size: 0.805rem;
+  }
+  .mathDetails summary {
+    flex-wrap: wrap;
+    row-gap: 1px;
+  }
+  .planCaption {
+    align-items: flex-start;
+  }
+  .planCaption svg {
+    margin-top: 3px;
+  }
+  .guideBar {
+    font-size: 0.835rem;
+    gap: 5px 12px;
+  }
+  .guideBar b {
+    width: 100%;
+  }
+  .guideBar button:first-of-type {
+    margin-left: 0;
+  }
+  .guideBar button:last-of-type {
+    margin-left: auto;
+  }
+  .planSwitch {
+    font-size: 0.83rem;
+    padding: 6px 8px;
+    margin-left: 1px;
+  }
+}
+@media (max-width: 465px) {
+  .casePrice.won .pricePoints {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 13px;
+  }
+  .casePrice.won .pricePoints > div:first-child {
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  .casePrice.won .pricePoints > div:first-child span {
+    grid-column: 1/-1;
+  }
+  .casePrice.won .pricePoints strong {
+    font-size: 1.04rem;
+  }
+  .termValue b {
+    font-size: 0.78rem;
+  }
+}
+@media (max-width: 370px) {
+  .pricePoints {
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+  }
+  .pricePoints > div {
+    display: grid;
+    grid-template-columns: 1fr 1.18fr;
+    gap: 5px;
+    align-items: center;
+  }
+  .pricePoints > div small {
+    grid-column: 2;
+  }
+  .casePrice.won .pricePoints {
+    grid-template-columns: 1fr;
+  }
+  .planHeading h2 svg {
+    display: none;
+  }
+  .planSwitch {
+    font-size: 0.79rem;
+  }
+}

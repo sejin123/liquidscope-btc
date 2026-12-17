@@ -1,0 +1,1137 @@
+:root {
+  --btc: #ffb243;
+  --gap: 18px;
+  --level0: #252b39;
+  --level1: #203c48;
+  --level2: #186363;
+  --level3: #25988a;
+  --level4: #71c594;
+  --level5: #f0cd61;
+  --level6: #fd914e;
+  --level7: #fa526c;
+}
+:root[data-theme="light"] {
+  --btc: #ac6300;
+  --level0: #e8ecf2;
+  --level1: #d3eaee;
+  --level2: #9dddd6;
+  --level3: #53c9b7;
+  --level4: #88cb8c;
+  --level5: #f3ca49;
+  --level6: #ff9949;
+  --level7: #f55167;
+}
+.topBar {
+  gap: clamp(24px, 3.7vw, 53px);
+}
+nav {
+  gap: clamp(16px, 2.1vw, 31px);
+}
+nav a {
+  white-space: nowrap;
+}
+.topBtns {
+  gap: 16px;
+}
+.currency {
+  padding: 3px;
+  border-color: var(--grid);
+}
+.currency button {
+  padding: 7px 11px;
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: 0.005em;
+}
+.currency button[aria-pressed="true"] {
+  color: var(--purple);
+  background: var(--glow);
+}
+.fxNote {
+  margin-top: 6px;
+  font-size: 0.825rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.fxNote span {
+  font-weight: 570;
+  color: var(--body);
+}
+.dialogWon {
+  margin-bottom: 14px;
+  color: var(--body);
+  line-height: 1.55;
+  font-size: 0.9rem;
+}
+.gold {
+  color: var(--btc) !important;
+}
+.surge,
+.surgeLabel,
+.surgeBody,
+.threshold,
+.graphFoot,
+.heatHead,
+.heatName,
+.heatTools,
+.scale,
+.heatKey,
+.breaks,
+.breaks span,
+.statusCard > div,
+.calTop,
+.calTop > div,
+.calLegend,
+.calLegend span,
+.feeds a {
+  display: flex;
+  align-items: center;
+}
+.surge {
+  padding: 14px 21px;
+  margin-bottom: var(--gap);
+  gap: 19px;
+  min-height: 64px;
+}
+.surgeLabel {
+  gap: 9px;
+  font-size: 0.955rem;
+  flex-shrink: 0;
+}
+.surgeLabel svg,
+.statusCard svg,
+.calendar h2 svg,
+.feeds h2 svg {
+  color: var(--purple);
+}
+.surgeBody {
+  gap: 13px;
+  font-size: 0.901rem;
+  color: var(--muted);
+  flex: 1;
+  line-height: 1.55;
+  white-space: nowrap;
+}
+.surgeBody i {
+  height: 15px;
+  width: 1px;
+  background: var(--grid);
+  margin: 0 3px;
+}
+.surgeBody strong {
+  font-weight: 630;
+  color: var(--text);
+  font-size: 0.99rem;
+}
+.surgeBody b {
+  color: var(--purple);
+  font-weight: 670;
+  margin-left: 4px;
+  font-size: 1.02rem;
+}
+.alarm {
+  background: color-mix(in srgb, var(--gold) 7%, var(--panel));
+  border-color: color-mix(in srgb, var(--gold) 40%, var(--line));
+}
+.alarm .surgeLabel,
+.alarm .surgeLabel svg,
+.alarm .surgeBody b {
+  color: var(--gold);
+}
+.threshold {
+  position: relative;
+  width: fit-content;
+  color: var(--body);
+  flex-shrink: 0;
+}
+.threshold select {
+  font: inherit;
+  font-weight: 560;
+  font-size: 0.875rem;
+  color: inherit;
+  appearance: none;
+  background-color: var(--control);
+  border: 1px solid var(--grid);
+  border-radius: 8px;
+  padding: 7px 30px 7px 11px;
+  cursor: pointer;
+  letter-spacing: -0.01em;
+}
+.threshold select:focus-visible {
+  outline: 2px solid var(--accent);
+}
+.threshold svg {
+  position: absolute;
+  right: 9px;
+  pointer-events: none;
+}
+.mobilePeriod {
+  display: none;
+}
+.marketPlot {
+  min-height: 412px;
+}
+.marketPlot .plotTools {
+  margin: 16px 0 27px;
+}
+.marketPlot .duration button {
+  font-size: 0.82rem;
+  padding: 6px 10px;
+}
+.marketPlot .graph {
+  margin-left: 59px;
+  font-size: 0.79rem;
+  min-height: 190px;
+}
+.marketPlot .gridLine span {
+  right: calc(100% + 7px);
+  font-variant-numeric: tabular-nums;
+}
+.marketPlot .withPrice {
+  margin-right: 66px;
+}
+.marketPlot .legend {
+  gap: 15px;
+}
+.btcToggle i {
+  width: 15px;
+  height: 2.5px;
+  border-radius: 2px;
+  background: var(--btc);
+}
+.priceTick {
+  position: absolute;
+  left: calc(100% + 10px);
+  transform: translateY(-50%);
+  white-space: nowrap;
+  color: var(--btc);
+  font-weight: 500;
+  pointer-events: none;
+}
+.btcLine,
+.priceDot {
+  pointer-events: none;
+}
+.priceDot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 100%;
+  background: var(--btc);
+  border: 1.5px solid var(--panel);
+  width: 9px;
+  height: 9px;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--btc) 16%, transparent);
+}
+.columns:not(.dense) .column i {
+  max-width: 42px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.dense .column i {
+  width: 83%;
+  left: 8.5%;
+  border-radius: 0;
+}
+.blankSlot {
+  background: repeating-linear-gradient(
+    45deg,
+    transparent 0px 3px,
+    var(--line) 3px 4px
+  );
+}
+.marketPlot .hit button {
+  padding: 0;
+  min-width: 0;
+  border-radius: 0;
+}
+.marketPlot .hit .chosen {
+  border-left: 1px dashed var(--muted);
+}
+.graphFoot {
+  margin-top: 44px;
+  justify-content: space-between;
+  text-align: left;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.graphFoot .gold {
+  font-weight: 560;
+}
+.plotNote {
+  color: var(--gold);
+  font-size: 0.85rem;
+  margin: 12px 0 0;
+  line-height: 1.5;
+}
+.marketPlot .tip {
+  font-size: 0.855rem;
+  padding: 13px 14px;
+  min-width: 186px;
+  white-space: nowrap;
+}
+.marketPlot .tip div {
+  gap: 14px;
+}
+.heatmap,
+.calendarLayout {
+  padding: 24px 25px;
+  margin: 0 0 var(--gap);
+}
+.heatHead,
+.heatKey,
+.calTop {
+  justify-content: space-between;
+  gap: 16px;
+}
+.heatName {
+  gap: 10px;
+}
+.heatTools {
+  gap: 23px;
+}
+.heatTools .seg button {
+  min-width: 44px;
+}
+.heatKey {
+  margin: 16px 0;
+  line-height: 1.5;
+  color: var(--muted);
+  font-size: 0.885rem;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.heatKey b {
+  font-weight: 500;
+  color: var(--body);
+  margin-left: 7px;
+}
+.heatKey strong {
+  color: var(--text);
+  margin-left: 8px;
+  font-weight: 650;
+}
+.scale {
+  gap: 4px;
+  font-size: 0.8rem;
+}
+.scale span {
+  margin: 0 5px;
+}
+.scale span:last-child {
+  margin-right: 0;
+}
+.scale .heatCell,
+.breaks .heatCell {
+  width: 15px;
+  height: 13px;
+  border-radius: 3px;
+  display: inline-block;
+}
+.scale .unavailable {
+  margin-left: 10px;
+}
+.heatScroll {
+  overflow-x: auto;
+  margin: 0 -3px;
+  padding: 3px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--grid) transparent;
+}
+.heatGrid {
+  min-width: 680px;
+  display: grid;
+  gap: 5px;
+}
+.heatLine {
+  display: grid;
+  grid-template-columns: 54px repeat(24, minmax(0, 1fr));
+  gap: 5px;
+  align-items: center;
+}
+.heatLine span {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.heatLine > span:first-child {
+  font-weight: 540;
+  color: var(--body);
+  position: sticky;
+  left: -3px;
+  background: var(--panel);
+  z-index: 2;
+  text-align: left;
+}
+.heatTicks {
+  margin-bottom: 3px;
+  text-align: center;
+}
+.heatTicks > span:first-child {
+  color: var(--muted);
+}
+.heatCell {
+  border-radius: 4px;
+  height: clamp(21px, 1.85vw, 27px);
+  border: none;
+  position: relative;
+  background: var(--cell);
+  transition: filter 0.15s ease;
+  min-width: 0;
+}
+button.heatCell:hover {
+  filter: brightness(1.15);
+}
+.heatCell.l0 {
+  --cell: var(--level0);
+}
+.heatCell.l1 {
+  --cell: var(--level1);
+}
+.heatCell.l2 {
+  --cell: var(--level2);
+}
+.heatCell.l3 {
+  --cell: var(--level3);
+}
+.heatCell.l4 {
+  --cell: var(--level4);
+}
+.heatCell.l5 {
+  --cell: var(--level5);
+}
+.heatCell.l6 {
+  --cell: var(--level6);
+}
+.heatCell.l7 {
+  --cell: var(--level7);
+}
+.heatCell.active {
+  outline: 2px solid var(--text);
+  outline-offset: 1px;
+  z-index: 1;
+}
+.heatCell.peak::after {
+  content: "";
+  position: absolute;
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 3px #0005;
+}
+.heatCell.unavailable {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--shade) 0 3px,
+    var(--grid) 3px 5px
+  );
+}
+.heatCell.future {
+  background: var(--shade);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.heatInfo {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr 1fr 1fr 0.72fr 0.9fr;
+  gap: 15px;
+  padding: 19px 0 0;
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+}
+.heatInfo > div {
+  display: grid;
+  gap: 6px;
+  align-content: center;
+}
+.heatInfo span,
+.statusCard span,
+.dayInfo p,
+.dayInfo dt,
+.calLegend,
+.calHint,
+.legendBox p,
+.breaks {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.heatInfo b {
+  font-size: 0.97rem;
+  font-weight: 610;
+  white-space: nowrap;
+}
+.legendBox {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 20px;
+}
+.legendBox h3 {
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+.breaks {
+  flex-wrap: wrap;
+  gap: 9px 20px;
+  margin: 15px 0;
+}
+.breaks span {
+  gap: 7px;
+  color: var(--body);
+}
+.legendBox p {
+  line-height: 1.65;
+}
+.alertHistory,
+.feeds {
+  overflow: hidden;
+}
+.timeBtn {
+  color: var(--purple);
+  font-weight: 550;
+}
+.statusCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap);
+  margin-bottom: var(--gap);
+}
+.statusCard {
+  padding: 23px 24px;
+}
+.statusCard > div {
+  gap: 9px;
+  color: var(--body);
+  font-weight: 550;
+  font-size: 0.95rem;
+}
+.statusCard b {
+  display: block;
+  font-size: 1.55rem;
+  letter-spacing: -0.03em;
+  margin: 14px 0 7px;
+}
+.statusCard span {
+  line-height: 1.55;
+}
+.calendarLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.95fr) minmax(255px, 1fr);
+  gap: 28px;
+}
+.calendar {
+  min-width: 0;
+}
+.calTop > div {
+  gap: 6px;
+}
+.calTop {
+  margin-bottom: 18px;
+}
+.calGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+.calGrid > span {
+  color: var(--muted);
+  font-size: 0.825rem;
+  text-align: center;
+  margin-bottom: 4px;
+}
+.calDay {
+  border-radius: 9px;
+  height: 64px;
+  background: var(--shade);
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.calDay b {
+  font-size: 0.955rem;
+  font-weight: 590;
+}
+.calDay span {
+  font-size: 0.77rem;
+  font-weight: 520;
+}
+.saved {
+  --state: var(--green);
+}
+.failed {
+  --state: var(--red);
+}
+.missing {
+  --state: var(--gold);
+}
+.scheduled {
+  --state: var(--muted);
+}
+.before {
+  --state: var(--muted);
+}
+.pending {
+  --state: var(--purple);
+}
+.calDay {
+  background: color-mix(in srgb, var(--state) 8%, var(--shade));
+  color: var(--state);
+}
+.calDay.before {
+  color: var(--muted);
+  opacity: 0.6;
+  background: transparent;
+}
+.calDay[aria-pressed="true"] {
+  border-color: var(--purple);
+  box-shadow: inset 0 0 0 1px var(--purple);
+  opacity: 1;
+}
+.calDay:hover {
+  border-color: var(--state);
+}
+.calLegend {
+  gap: 10px 18px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.calLegend span {
+  gap: 7px;
+}
+.calLegend i {
+  width: 8px;
+  height: 8px;
+  background: var(--state);
+  border-radius: 2px;
+}
+.dayInfo {
+  border-left: 1px solid var(--line);
+  padding: 7px 4px 0 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.dayInfo h2 {
+  flex-wrap: wrap;
+}
+.dayInfo p {
+  margin-top: 24px;
+  font-size: 0.925rem;
+  line-height: 1.65;
+}
+.dayInfo strong {
+  font-size: clamp(1.25rem, 2vw, 1.7rem);
+  letter-spacing: -0.025em;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.stateTag {
+  font-size: 0.8rem;
+  padding: 5px 8px;
+  background: color-mix(in srgb, var(--state) 11%, var(--panel));
+  color: var(--state);
+  border-radius: 6px;
+  font-weight: 600;
+}
+.dayInfo dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px 5px;
+  font-size: 0.92rem;
+  margin: 25px 0;
+}
+.dayInfo dd {
+  text-align: right;
+}
+.dayInfo .outline {
+  width: fit-content;
+  background: var(--control);
+  margin-bottom: 18px;
+}
+.calHint {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  line-height: 1.7;
+}
+.feeds a {
+  gap: 6px;
+  justify-content: flex-end;
+  color: var(--body);
+}
+.feeds a:hover {
+  color: var(--purple);
+}
+.files {
+  max-height: 76vh;
+  overflow: auto;
+}
+.fileGrid pre {
+  max-height: 76vh;
+}
+@media (max-width: 1120px) {
+  :root {
+    --gap: 14px;
+  }
+  .topBar {
+    gap: 27px;
+  }
+  .topBtns {
+    gap: 12px;
+  }
+  nav {
+    gap: 19px;
+  }
+  nav a {
+    font-size: 0.925rem;
+  }
+  .seg.currency button {
+    padding: 6px 8px;
+  }
+  .surge {
+    padding: 13px 18px;
+    gap: 15px;
+  }
+  .surgeBody {
+    gap: 10px;
+    font-size: 0.86rem;
+  }
+  .marketPlot .duration button {
+    padding: 6px 7px;
+    font-size: 0.8rem;
+  }
+  .heatmap,
+  .calendarLayout {
+    padding: 21px;
+  }
+  .heatInfo {
+    gap: 10px;
+    grid-template-columns: 1.16fr 1fr 1fr 1fr 0.7fr 0.92fr;
+  }
+  .heatInfo b {
+    font-size: 0.91rem;
+  }
+  .marketPlot .graph {
+    margin-left: 52px;
+  }
+  .marketPlot .withPrice {
+    margin-right: 61px;
+  }
+  .heatInfo span {
+    font-size: 0.81rem;
+  }
+  .calendarLayout {
+    gap: 20px;
+  }
+  .dayInfo {
+    padding-left: 19px;
+  }
+}
+@media (max-width: 990px) {
+  .topBar {
+    gap: 23px;
+  }
+  .topBtns .src span {
+    display: none;
+  }
+  .topBtns {
+    gap: 10px;
+  }
+  .topBtns .sep {
+    display: none;
+  }
+  nav {
+    gap: 16px;
+  }
+  .topBar .brand {
+    font-size: 1.25rem;
+  }
+  .brand svg {
+    width: 28px;
+  }
+  .surgeBody {
+    white-space: normal;
+    gap: 4px 9px;
+    flex-wrap: wrap;
+  }
+  .surgeBody i {
+    display: none;
+  }
+  .marketPlot .duration {
+    display: none;
+  }
+  .mobilePeriod {
+    display: flex;
+  }
+  .marketPlot .legend {
+    gap: 10px;
+  }
+  .marketPlot .axisHint {
+    display: none;
+  }
+  .heatInfo {
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 16px;
+  }
+  .calDay {
+    height: 55px;
+  }
+  .calDay span {
+    font-size: 0.75rem;
+  }
+  .calGrid {
+    gap: 4px;
+  }
+}
+@media (max-width: 850px) {
+  .topBar {
+    gap: 15px;
+  }
+  nav a {
+    font-size: 0.855rem;
+  }
+  nav {
+    gap: 14px;
+  }
+  .topBar .brand {
+    font-size: 1.15rem;
+    gap: 5px;
+  }
+  .topBtns {
+    gap: 7px;
+  }
+  .currency button {
+    padding: 5px 7px;
+  }
+  .marketPlot .graph {
+    margin-left: 45px;
+  }
+  .marketPlot .withPrice {
+    margin-right: 55px;
+  }
+  .marketPlot .hit button span {
+    font-size: 0.75rem;
+  }
+  .calendarLayout {
+    grid-template-columns: 1fr;
+  }
+  .dayInfo {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding: 18px 0 0;
+  }
+  .dayInfo p {
+    margin-top: 14px;
+  }
+  .calHint {
+    margin-top: 16px;
+  }
+  .dayInfo dl {
+    margin: 16px 0;
+  }
+  .statusCard {
+    padding: 18px;
+  }
+  .statusCard b {
+    font-size: 1.35rem;
+  }
+}
+@media (max-width: 760px) {
+  .topBar {
+    gap: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .topBar .brand {
+    font-size: 1.2rem;
+  }
+  .topBtns {
+    gap: 11px;
+  }
+  .currency button {
+    font-size: 0.78rem;
+  }
+  nav {
+    justify-content: space-between;
+    gap: 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  nav a {
+    font-size: 0.9rem;
+  }
+  .surge {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 7px 10px;
+    padding: 13px 16px;
+  }
+  .surgeBody {
+    grid-column: 1/3;
+    grid-row: 2;
+    font-size: 0.83rem;
+  }
+  .surgeBody b,
+  .surgeBody strong {
+    font-size: 0.925rem;
+  }
+  .surgeLabel {
+    font-size: 0.92rem;
+  }
+  .threshold select {
+    font-size: 0.82rem;
+    padding: 6px 25px 6px 9px;
+  }
+  .surge .threshold {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .marketPlot {
+    min-height: 370px;
+  }
+  .graphFoot {
+    font-size: 0.78rem;
+    gap: 8px;
+  }
+  .marketPlot .legend {
+    gap: 12px;
+  }
+  .marketPlot .graph {
+    min-height: 178px;
+  }
+  .marketPlot .hit button span.minor {
+    display: none;
+  }
+  .marketPlot .hit button span.major {
+    display: block;
+  }
+  .marketPlot .tip,
+  .marketPlot .tip.left {
+    left: 50% !important;
+    transform: translateX(-50%);
+    min-width: 155px;
+    font-size: 0.81rem;
+    top: 0;
+  }
+  .heatHeader {
+    gap: 8px;
+  }
+  .heatTools {
+    gap: 10px;
+  }
+  .heatTools .mutedLink {
+    display: none;
+  }
+  .heatTools .seg button {
+    min-width: 36px;
+  }
+  .heatmap,
+  .calendarLayout {
+    padding: 16px;
+  }
+  .heatKey {
+    margin: 14px 0;
+    font-size: 0.82rem;
+  }
+  .heatKey .scale {
+    gap: 3px;
+  }
+  .heatKey .scale span:first-child {
+    margin-left: 0;
+  }
+  .heatGrid {
+    min-width: 620px;
+    gap: 4px;
+  }
+  .heatLine {
+    gap: 4px;
+    grid-template-columns: 47px repeat(24, minmax(0, 1fr));
+  }
+  .heatCell {
+    height: 23px;
+  }
+  .heatInfo {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 12px;
+    margin-top: 14px;
+    padding-top: 15px;
+  }
+  .statusCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .statusCard:first-child {
+    grid-column: 1/3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .statusCard:first-child b {
+    margin: 0;
+  }
+  .statusCard {
+    padding: 16px;
+  }
+  .statusCard > div,
+  .statusCard span {
+    font-size: 0.84rem;
+  }
+  .statusCard b {
+    font-size: 1.18rem;
+  }
+  .statusCard:first-child span {
+    width: 100%;
+  }
+  .calDay {
+    height: 50px;
+  }
+  .calLegend {
+    font-size: 0.8rem;
+    gap: 10px 12px;
+  }
+  .heatInfo b {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .alertHistory .tableTitle {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 495px) {
+  .marketPlot .priceTick {
+    font-size: 0.75rem;
+    left: calc(100% + 6px);
+  }
+  .marketPlot .graph {
+    margin-left: 43px;
+    font-size: 0.75rem;
+  }
+  .marketPlot .withPrice {
+    margin-right: 52px;
+  }
+  .marketPlot .legend {
+    gap: 8px;
+  }
+  .marketPlot .legend button {
+    gap: 5px;
+    font-size: 0.79rem;
+  }
+  .marketPlot .plotTools {
+    gap: 6px;
+  }
+  .marketPlot .plotTools .view {
+    gap: 2px;
+  }
+  .marketPlot .plotTools .view button {
+    width: 24px;
+  }
+  .heatName {
+    gap: 6px;
+  }
+  .heatHead {
+    gap: 6px;
+  }
+  .heatName .smallTag {
+    display: none;
+  }
+  .heatTools .seg button {
+    min-width: 34px;
+  }
+  .topBar .brand {
+    font-size: 1.085rem;
+  }
+  .topBar .brand svg {
+    width: 25px;
+  }
+  .topBtns {
+    gap: 7px;
+  }
+  .topBtns .icon {
+    width: 27px;
+  }
+  .seg.currency button {
+    padding: 5px 7px;
+  }
+  nav a {
+    font-size: 0.825rem;
+    letter-spacing: -0.03em;
+  }
+  nav {
+    gap: 10px;
+  }
+  .surgeBody span:last-child {
+    width: 100%;
+  }
+  .calGrid {
+    gap: 4px;
+  }
+  .calDay span {
+    width: 6px;
+    height: 6px;
+    background: var(--state);
+    border-radius: 50%;
+    font-size: 0;
+  }
+  .calDay.before span {
+    visibility: hidden;
+  }
+  .calDay {
+    height: 44px;
+  }
+  .calTop h2 {
+    font-size: 1rem;
+  }
+  .calLegend {
+    gap: 8px 12px;
+  }
+  .graphFoot {
+    font-size: 0.75rem;
+  }
+  .marketPlot .withPrice .hit button:nth-child(1) span {
+    left: 90%;
+  }
+  .marketPlot .hit button span.major {
+    font-size: 0.75rem;
+  }
+  .threshold select {
+    font-size: 0.79rem;
+  }
+  .heatKey b,
+  .heatKey strong {
+    margin-left: 4px;
+  }
+  .calHint {
+    font-size: 0.82rem;
+  }
+}
+@media (max-width: 380px) {
+  .topBar .brand svg {
+    display: none;
+  }
+  .marketPlot .legend {
+    gap: 6px;
+  }
+  .marketPlot .legend button {
+    font-size: 0.75rem;
+  }
+  .marketPlot .plotTools .view button {
+    width: 21px;
+  }
+  .marketPlot .plotTools .view button svg {
+    width: 15px;
+  }
+  .marketPlot .plotTools .view {
+    gap: 1px;
+  }
+  .marketPlot .graph {
+    margin-left: 43px;
+  }
+  .marketPlot .withPrice {
+    margin-right: 52px;
+  }
+  .heatName h2 {
+    font-size: 0.95rem;
+  }
+}

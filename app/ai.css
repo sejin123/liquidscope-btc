@@ -1,0 +1,445 @@
+.fCompact {
+  display: none;
+}
+.aiIntro,
+.aiTitle,
+.aiControl,
+.aiRun,
+.aiScale,
+.aiChoice,
+.aiHolding,
+.aiReturn,
+.aiReturn > div,
+.aiHint,
+.aiModes,
+.aiReset {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.aiIntro,
+.aiScale,
+.aiHolding,
+.aiReturn {
+  justify-content: space-between;
+}
+.aiIntro,
+.aiReturn,
+.aiHolding,
+.aiChoice {
+  flex-wrap: wrap;
+}
+.aiIntro {
+  gap: 16px;
+  background:
+    linear-gradient(105deg, var(--glow), transparent 58%), var(--panel);
+}
+.aiIntro p,
+.aiSignal p,
+.aiList p {
+  line-height: 1.55;
+  color: var(--body);
+  margin: 8px 0 0;
+  font-size: 0.91rem;
+  word-break: keep-all;
+}
+.aiTitle span,
+.aiChoice > span {
+  font-size: 0.85rem;
+  font-weight: 590;
+  color: var(--body);
+  background: var(--control);
+  border-radius: 6px;
+  padding: 5px 9px;
+}
+.aiTitle span.on {
+  color: var(--green);
+  background: color-mix(in srgb, var(--green) 12%, transparent);
+}
+.aiTitle span.on::before {
+  content: "";
+  display: inline-block;
+  vertical-align: 2px;
+  width: 6px;
+  height: 6px;
+  background: currentColor;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.aiRun,
+.aiReset {
+  border-radius: 9px;
+  font-weight: 680;
+  min-height: 42px;
+  justify-content: center;
+  font-size: 0.95rem;
+  padding: 11px 18px;
+  background: var(--purple);
+  color: var(--bg);
+}
+.aiReset {
+  padding: 10px 12px;
+}
+.aiRun.stop,
+.aiReset {
+  background: var(--control);
+  color: var(--text);
+  border: 1px solid var(--grid);
+}
+.aiRun:hover,
+.aiReset:hover {
+  box-shadow: 0 0 0 2px var(--glow);
+}
+.aiSignal small,
+.aiPortfolio small,
+.aiReturn small,
+.aiList time,
+.aiList h3 span {
+  font-size: 0.84rem;
+  color: var(--muted);
+  font-weight: 480;
+}
+.aiChoice {
+  margin-top: 17px;
+  gap: 12px;
+}
+.aiChoice strong,
+.aiReturn strong {
+  font-size: 1.72rem;
+  letter-spacing: -0.025em;
+}
+.aiChoice > span.up {
+  color: var(--green);
+}
+.aiChoice > span.down {
+  color: var(--red);
+}
+.aiSignal {
+  display: flex;
+  flex-direction: column;
+}
+.aiSignal > p:not(.fNote) {
+  flex: 1;
+  padding-bottom: 16px;
+}
+.aiScale,
+.aiHint {
+  font-size: 0.88rem;
+  color: var(--body);
+}
+.aiScale b {
+  font-weight: 580;
+}
+.aiBar {
+  display: flex;
+  justify-content: space-between;
+  background: var(--grid);
+  height: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 9px 0;
+}
+.aiBar i:first-child {
+  background: var(--green);
+}
+.aiBar i:last-child {
+  background: var(--red);
+}
+.aiHolding {
+  padding: 14px 0 0;
+  gap: 5px;
+  font-size: 0.93rem;
+  color: var(--body);
+}
+.aiHolding span {
+  font-size: 0.87rem;
+}
+.aiPortfolio .aiRealized {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 5px;
+  row-gap: 3px;
+  line-height: 1.5;
+}
+.aiRealized b {
+  font-weight: 720;
+  white-space: nowrap;
+}
+.aiPortfolio .aiBasis {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.45;
+  word-break: keep-all;
+}
+.aiList .aiTradeRate {
+  display: block;
+  font-size: 0.83rem;
+  font-weight: 570;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.aiList h3 {
+  line-height: 1.5;
+  word-break: keep-all;
+}
+.aiPortfolio .fStats {
+  margin-top: 12px;
+  gap: 10px;
+}
+.aiPortfolio .fStats dd {
+  font-size: 1rem;
+}
+.aiHint {
+  align-items: flex-start;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+.aiHint svg {
+  color: var(--purple);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.aiModes {
+  padding: 4px;
+  gap: 3px;
+  background: var(--shade);
+  border-radius: 9px;
+}
+.aiModes button {
+  font-size: 0.88rem;
+  color: var(--body);
+  font-weight: 580;
+  padding: 7px 13px;
+  border-radius: 6px;
+}
+.aiModes button[aria-pressed="true"] {
+  background: var(--glow);
+  color: var(--purple);
+}
+.aiReturn {
+  margin-top: 17px;
+}
+.aiReturn b {
+  font-size: 0.94rem;
+  font-weight: 550;
+}
+.aiList h3 {
+  font-size: 0.98rem;
+  margin: 20px 0 10px;
+}
+.aiScroll {
+  overflow: auto;
+  max-height: 356px;
+  border-top: 1px solid var(--line);
+}
+.aiEvent,
+.aiList summary {
+  display: grid;
+  align-items: center;
+  gap: 8px 16px;
+  grid-template-columns: 95px 130px 1fr;
+  font-size: 0.89rem;
+  color: var(--body);
+  padding: 13px 5px;
+  line-height: 1.45;
+}
+.aiList details,
+.aiEvent {
+  border-bottom: 1px solid var(--line);
+}
+.aiList summary {
+  grid-template-columns: 95px 1fr 1fr 90px 18px;
+  cursor: pointer;
+  list-style: none;
+}
+.aiList summary::-webkit-details-marker {
+  display: none;
+}
+.aiList summary:hover {
+  background: var(--hover);
+}
+.aiList summary > b {
+  text-align: right;
+}
+.aiList summary > span:first-child {
+  font-weight: 690;
+}
+.aiList details[open] svg {
+  transform: rotate(180deg);
+}
+.aiList details > div {
+  background: var(--shade);
+  padding: 8px 12px 12px;
+}
+.aiList p {
+  margin-top: 4px;
+  font-size: 0.87rem;
+}
+.aiDocs {
+  font-size: 0.91rem;
+}
+@media (max-width: 620px) {
+  .aiIntro {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .aiRun {
+    flex: 1;
+  }
+  .aiReturn {
+    gap: 6px;
+  }
+  .aiEvent,
+  .aiList summary {
+    gap: 5px 8px;
+    font-size: 0.84rem;
+  }
+  .aiList summary {
+    grid-template-columns: 1fr 2fr 1.15fr 1fr 16px;
+    padding: 12px 0;
+  }
+  .aiList summary time {
+    font-size: 0.78rem;
+  }
+  .aiEvent {
+    grid-template-columns: 100px auto;
+  }
+  .aiEvent span {
+    grid-column: 1 / -1;
+  }
+  .aiChoice strong,
+  .aiReturn strong {
+    font-size: 1.53rem;
+  }
+  .aiHint,
+  .aiScale,
+  .aiIntro p {
+    font-size: 0.84rem;
+  }
+  .aiModes button {
+    padding: 7px 10px;
+    font-size: 0.83rem;
+  }
+}
+@media (max-width: 485px) {
+  .fTabs a > span:first-of-type {
+    display: none;
+  }
+  .fCompact {
+    display: inline;
+  }
+  .aiList summary {
+    grid-template-columns: auto auto 1fr 16px;
+  }
+  .aiList summary time {
+    grid-column: 1/3;
+    grid-row: 2;
+  }
+  .aiList summary b,
+  .aiList summary svg {
+    grid-row: 1/3;
+  }
+  .aiList summary b {
+    grid-column: 3;
+  }
+  .aiList summary svg {
+    grid-column: 4;
+  }
+  .aiScale,
+  .aiTitle {
+    gap: 5px;
+  }
+}
+
+.aiMore {
+  color: var(--purple);
+  padding: 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  width: 100%;
+  border-radius: 7px;
+  background: var(--glow);
+  margin: 8px 0 0;
+}
+
+.botStatus,
+.botStatus button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.botStatus {
+  font-size: 0.84rem;
+  color: var(--muted);
+  gap: 8px 20px;
+  flex-wrap: wrap;
+}
+.botStatus button {
+  padding: 3px 0;
+  margin-left: auto;
+  color: var(--purple);
+  font-weight: 600;
+}
+
+.aiReview .aiScale {
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 0;
+}
+.aiReview h3 {
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0;
+}
+.aiReview .aiScale span {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.aiReview p {
+  word-break: keep-all;
+  line-height: 1.65;
+  margin: 8px 0 0;
+}
+.aiReview p:not(.fNote) {
+  font-size: 0.9rem;
+  color: var(--body);
+}
+.aiReview p b {
+  color: var(--purple);
+  margin-right: 6px;
+}
+.aiEvent b,
+.aiList summary span {
+  word-break: keep-all;
+}
+
+.quarterStats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  background: var(--shade);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 14px 0 10px;
+}
+.quarterStats span,
+.quarterStats b {
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+.quarterStats span {
+  font-size: 0.83rem;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+.quarterStats b {
+  font-size: 1rem;
+}
+@media (max-width: 630px) {
+  .quarterStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 12px;
+  }
+}

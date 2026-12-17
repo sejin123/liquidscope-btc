@@ -1,0 +1,406 @@
+.botSettings {
+  font-size: 0.91rem;
+}
+.botSettings:has(.botToggle[aria-expanded="false"]) {
+  padding-block: 12px;
+}
+.botSettingsTop,
+.botSummary,
+.botSave,
+.botSave > div,
+.botInput,
+.botLimit {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.botSettingsTop,
+.botSave,
+.botLimit {
+  justify-content: space-between;
+}
+.botSummary {
+  gap: 6px 28px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.botSummary b {
+  font-weight: 630;
+  margin-left: 5px;
+  color: var(--text);
+}
+.botToggle,
+.botCancel {
+  font-weight: 580;
+  font-size: 0.88rem;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--control);
+}
+.botToggle {
+  color: var(--purple);
+  background: var(--glow);
+}
+.botToggle[aria-expanded="true"] svg:last-child {
+  transform: rotate(180deg);
+}
+.botFields {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px clamp(18px, 2.4vw, 40px);
+  margin: 18px 0 0;
+  padding: 0;
+  min-width: 0;
+  border: none;
+}
+.botFields > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 570;
+  min-width: 0;
+  color: var(--body);
+}
+.botFields label,
+.botFields #bot-mode {
+  line-height: 22px;
+}
+.botModes,
+.botInput {
+  background: var(--shade);
+  border: 1px solid var(--grid);
+  border-radius: 8px;
+  height: 42px;
+}
+.botInput {
+  padding: 0 12px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.botInput input {
+  min-width: 0;
+  flex: 1;
+  height: 100%;
+  color: var(--text);
+  font: inherit;
+  font-weight: 650;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  background: none;
+}
+.botInput:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--glow);
+}
+.botInput:has([aria-invalid="true"]) {
+  border-color: var(--red);
+}
+.botAmounts,
+.botModes {
+  display: flex;
+  gap: 5px;
+}
+.botModes {
+  padding: 3px;
+}
+.botAmounts button,
+.botModes button {
+  flex: 1 1 0;
+  border-radius: 6px;
+  font-size: 0.89rem;
+}
+.botAmounts button {
+  background: var(--control);
+  font-size: 0.82rem;
+  min-height: 30px;
+}
+.botSettings button[aria-pressed="true"] {
+  color: var(--purple);
+  background: var(--glow);
+  font-weight: 700;
+}
+.botSettings button:enabled:hover {
+  box-shadow: inset 0 0 0 1px var(--purple);
+}
+.botLimit strong {
+  color: var(--purple);
+  font-size: 1.12rem;
+}
+.botFields > div > input[type="range"] {
+  width: 100%;
+  cursor: pointer;
+  height: 42px;
+  margin: 0;
+  accent-color: var(--purple);
+}
+.botSettings p {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 450;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.botFields.botRange {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 2.1fr);
+}
+.botFields .leverageRange {
+  gap: 0;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.leverageEnds,
+.leverageEnd,
+.leverageStep {
+  display: flex;
+  align-items: center;
+}
+.leverageEnds {
+  justify-content: space-between;
+  gap: 10px;
+}
+.leverageEnd {
+  gap: 9px;
+}
+.leverageStep {
+  border-radius: 8px;
+  background: var(--control);
+  overflow: hidden;
+}
+.leverageStep strong {
+  color: var(--purple);
+  font-size: 1rem;
+  min-width: 45px;
+  text-align: center;
+}
+.leverageStep button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  color: var(--body);
+}
+.leverageStep button:focus-visible,
+.leverageScale button:focus-visible {
+  outline-offset: -2px;
+}
+.leverageTrack {
+  position: relative;
+  height: 46px;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.leverageRail,
+.leverageScale {
+  position: relative;
+  margin-inline: 19px;
+}
+.leverageRail {
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 99px;
+  height: 7px;
+  background: color-mix(in srgb, var(--muted) 30%, var(--line));
+  pointer-events: none;
+}
+.leverageSpan {
+  position: absolute;
+  inset-block: 0;
+  border-radius: inherit;
+  background: var(--purple);
+}
+.leverageRail i,
+.leverageGrip {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+.leverageRail i {
+  height: 3px;
+  width: 3px;
+  background: var(--muted);
+  opacity: 0.7;
+}
+.leverageRail i.inBand {
+  background: white;
+  opacity: 0.68;
+}
+.leverageGrip {
+  height: 20px;
+  width: 20px;
+  border: 3px solid var(--purple);
+  background: #fff;
+  box-shadow:
+    0 0 0 2px var(--shade),
+    0 2px 5px #0004;
+}
+.leverageGrip input {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 22px;
+  height: 38px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.leverageGrip:focus-within {
+  z-index: 1;
+  box-shadow:
+    0 0 0 2px var(--shade),
+    0 0 0 5px color-mix(in srgb, var(--purple) 45%, transparent);
+}
+.leverageScale {
+  container-type: inline-size;
+  height: 30px;
+  margin-top: -5px;
+}
+.leverageScale button {
+  position: absolute;
+  transform: translateX(-50%);
+  width: calc(100% / 19);
+  height: 28px;
+  text-align: center;
+  font-size: clamp(11px, 3cqi, 13px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 560;
+  line-height: 28px;
+  color: var(--muted);
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.leverageScale .inside {
+  color: var(--body);
+}
+.leverageScale .end {
+  color: var(--purple);
+  background: var(--glow);
+  font-weight: 700;
+}
+@container (max-width: 340px) {
+  .leverageScale button:nth-child(odd) {
+    display: none;
+  }
+  .leverageScale button {
+    width: calc(200% / 19);
+    font-size: 12px;
+  }
+}
+.botFields:disabled .leverageTrack {
+  cursor: default;
+  opacity: 0.6;
+}
+@media (max-width: 1040px) {
+  .botFields.botRange {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .botFields.botRange > div:first-child {
+    grid-column: auto;
+    display: flex;
+  }
+  .botFields .leverageRange {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 610px) {
+  .leverageEnd {
+    gap: 5px;
+  }
+  .leverageEnds {
+    gap: 4px;
+  }
+  .leverageStep button {
+    width: 30px;
+    height: 34px;
+  }
+  .leverageStep strong {
+    font-size: 0.92rem;
+    min-width: 36px;
+  }
+
+  .leverageRail,
+  .leverageScale {
+    margin-inline: 16px;
+  }
+}
+
+@media (max-width: 350px) {
+  .leverageEnd {
+    flex-direction: column;
+    align-items: start;
+  }
+  .leverageEnd:last-child {
+    align-items: end;
+  }
+}
+.botFields p[role="alert"] {
+  color: var(--red);
+}
+.botSave {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-top: 16px;
+  gap: 15px;
+}
+.botVerify p {
+  color: var(--body);
+}
+.botVerify b {
+  color: var(--text);
+}
+@media (max-width: 825px) {
+  .botFields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .botFields > div:first-child {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .botFields > div:first-child :is(label, p) {
+    grid-column: 1 / -1;
+  }
+  .botSummary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 610px) {
+  .botFields,
+  .botFields > div:first-child {
+    display: flex;
+    flex-direction: column;
+  }
+  .botSettingsTop {
+    flex-wrap: wrap;
+  }
+  .botSummary {
+    font-size: 0.84rem;
+  }
+  .botToggle {
+    padding-inline: 10px;
+    gap: 5px;
+  }
+  .botFields > div > input[type="range"] {
+    height: 30px;
+  }
+  .botAmounts button {
+    min-height: 34px;
+  }
+  .botSave {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .botSave .aiRun {
+    flex: 1;
+  }
+}
